@@ -7,7 +7,7 @@
 body,h1,h2,h3,p{margin:0}body{height:100vh;height:100dvh;overflow:hidden}button,a{color:inherit;cursor:pointer;text-decoration:none}button{background:none;padding:0;border:0;font:inherit;letter-spacing:.105em}a:hover,button:hover{color:var(--brass)}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #e8ba6a;outline-offset:5px}button,svg{flex:none}svg{stroke:currentColor;stroke-width:1.35;fill:none;width:22px;height:22px;vertical-align:middle}button:active{opacity:.76}button{min-height:40px}button:disabled{opacity:.4;pointer-events:none}
 [hidden]{display:none!important}.row,header,nav,.brand,.action,.tools,.rail,.arrow,.select,.callout,.magnify,.inner,.epochs,.subtitle{display:flex;align-items:center}.fill,#orbit,main,section{position:absolute;inset:0}section{overflow:hidden}header{position:absolute;top:0;left:0;right:0;z-index:6;justify-content:space-between;padding:clamp(16px,3.8vh,49px) var(--g);background:linear-gradient(#10130eb0,transparent);pointer-events:none}header>*{pointer-events:auto}.brand{gap:14px;text-align:left}.mark{height:42px;width:38px;color:var(--brass);stroke-width:1.5}.brand b{display:block;font:600 20px/1.15 var(--serif);letter-spacing:.22em}.en{font:11px Georgia,serif;letter-spacing:.2em;text-transform:uppercase}.brand .en{display:block;font-size:9px;letter-spacing:.145em;padding-top:6px}nav{gap:clamp(18px,3vw,58px)}nav button{position:relative;font-size:14px;letter-spacing:.15em;text-shadow:0 1px 5px #15160e69}nav button[aria-current=true]:after{content:"";height:1px;background:var(--brass);position:absolute;bottom:0;left:0;right:.15em}.play{display:flex;align-items:center;gap:9px}.play svg{height:19px;width:19px}
 #story{isolation:isolate}#still,#shadow{pointer-events:none}#still{position:absolute;width:100%;height:100%;object-fit:cover;object-position:var(--focus,50%) 50%;transition:opacity .5s;user-select:none}#shadow{background:linear-gradient(0deg,#090c09e8 0%,#12140e89 23%,transparent 52%),linear-gradient(90deg,#11160f80,#13140d2e 43%,transparent 74%),linear-gradient(#0a100e46,transparent 34%)}.tools{position:absolute;right:var(--g);bottom:clamp(144px,20vh,238px);gap:15px}.magnify,.arrow{justify-content:center;width:46px;height:46px;border:1px solid #fbf5e967;border-radius:50%;background:#0e100b26;transition:.25s}.magnify:hover,.arrow:hover,.action:hover i{background:#f0debb;color:#302519;border-color:transparent}.copy{position:absolute;bottom:clamp(150px,21vh,265px);left:var(--g);max-width:65vw;text-shadow:0 2px 17px #1d1d1670}.subtitle{gap:16px;margin-bottom:22px;letter-spacing:.26em;font-size:13px;color:var(--brass)}.subtitle:before{content:"";height:1px;width:36px;background:currentColor}.copy h1{font:400 clamp(48px,min(6.1vw,10vh),122px)/1.18 var(--serif);letter-spacing:.105em;margin-left:-.045em}.home h1{font:400 clamp(100px,min(11vw,18vh),225px)/1 var(--serif);letter-spacing:.18em}.copy p{font:17px/1.75 var(--serif);margin-top:21px;letter-spacing:.09em;max-width:31em}.home p{font-size:clamp(18px,1.5vw,28px);letter-spacing:.23em}.action{gap:15px;margin-top:clamp(24px,4.8vh,69px);font-size:14px;letter-spacing:.22em}.action i{display:grid;place-items:center;height:53px;width:53px;border:1px solid var(--brass);border-radius:50%;color:var(--brass);transition:.25s}.action i svg{width:25px}.action small{font-size:11px;letter-spacing:.12em;color:#e3daca;margin-left:12px}.rail{position:absolute;bottom:clamp(18px,4.8vh,67px);left:var(--g);right:var(--g);gap:clamp(16px,2.9vw,61px);border-top:1px solid var(--rule);padding-top:clamp(10px,2.2vh,27px)}#chapters{display:flex;flex:1;justify-content:space-between;gap:10px}#chapters button{display:flex;align-items:center;gap:10px;position:relative;white-space:nowrap;font:16px var(--serif);letter-spacing:.12em}#chapters b,.numbers{font:italic 15px Georgia;letter-spacing:.06em;color:var(--brass)}#chapters button[aria-current=true]:after{content:"";background:var(--brass);height:2px;position:absolute;top:calc(-1 * clamp(10px,2.2vh,27px) - 1px);left:0;right:0}#chapters button[aria-current=true]{color:var(--brass)}.row{gap:12px}.mini{font-size:12px;letter-spacing:.15em}.rule{height:25px;border-left:1px solid var(--rule)}#indexLabel{gap:9px;display:flex;align-items:center}.select{gap:24px;position:absolute;right:var(--g);top:clamp(90px,13vh,170px);background:rgba(17,20,15,.62);backdrop-filter:blur(12px);padding:2px 20px;border-radius:2px}.select button{font-size:13px;color:#fff9ebba}.select button.selected{color:var(--brass)}.select button.selected:before{content:"";display:inline-block;width:6px;height:6px;background:currentColor;transform:rotate(45deg);margin:0 10px 2px 0}.callout{position:absolute;left:var(--x);top:var(--y);transform:translate(-15px,-50%);gap:8px}.callout b{height:30px;width:30px;border:1px solid #f3dfb4bb;border-radius:50%;background:#1a180e50;display:grid;place-items:center}.callout b:before{content:"";height:8px;width:8px;border-radius:50%;background:var(--silk);box-shadow:0 0 0 5px #ffe1ac33}.callout span,.pin{background:#101710b8;padding:8px 12px;white-space:nowrap;border-radius:2px;font-size:12px;backdrop-filter:blur(8px)}#list{position:absolute;z-index:7;inset:0;overflow:auto;background:#131711fa;padding:4vh var(--g)}.inner{justify-content:space-between;gap:14px}h2{font:400 clamp(30px,4vw,65px)/1.35 var(--serif);letter-spacing:.12em}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:3vh 1.8vw;margin:5vh 0}.tiles button{text-align:left;position:relative;overflow:hidden}.tiles img{width:100%;height:25vh;object-fit:cover;display:block;margin-bottom:14px;transition:.8s}.tiles button:hover img{filter:brightness(1.16)}.tiles strong{font:21px var(--serif);margin-left:18px}
-#terrain{background:radial-gradient(65% 73%,#534938,#171a16)}#orbit{overflow:hidden;opacity:0;transition:opacity .4s}#orbit.ready{opacity:1}#orbit canvas{cursor:grab}#orbit canvas:active{cursor:grabbing}.pin{position:absolute;transform:translate(-50%,-50%);min-height:34px;border:1px solid #f4da963d}.pin:before{content:"";width:6px;height:6px;border-radius:50%;background:#ecd6a6;display:inline-block;margin:0 8px 2px 0}.compass{position:absolute;top:17%;right:var(--g);display:grid;place-items:center;pointer-events:none}.compass svg{height:63px;width:63px}.mapfoot{position:absolute;bottom:0;left:0;right:0;padding:10vh var(--g) 4vh;background:linear-gradient(transparent,#0a0d09eb);pointer-events:none}.mapfoot button{pointer-events:auto}.mapfoot .row{gap:24px}.mapfoot p{color:#e0d7c6;font-size:12px;line-height:1.8;letter-spacing:.08em;margin-top:9px}.mapfoot strong{font:24px var(--serif);letter-spacing:.19em}.zoom{position:absolute;right:var(--g);top:48%;display:grid;gap:10px}.zoom button{font:22px Georgia;background:#1d1f17ac}.message{display:grid;place-items:center;color:#e7cda3}#flat{object-fit:contain;width:100%;height:100%;padding:110px 0 125px}#screen{background:#070806;display:grid;place-items:center}video{display:block;max-height:calc(100dvh - 114px);width:100%;margin-top:76px;aspect-ratio:16/9;background:black}#movieError{position:absolute;padding:25px;background:#24241f;max-width:400px;line-height:1.9}
+#terrain{background:radial-gradient(65% 73%,#534938,#171a16)}#orbit{overflow:hidden;opacity:0}#orbit.ready{opacity:1}#orbit canvas{cursor:grab}#orbit canvas:active{cursor:grabbing}.pin{position:absolute;transform:translate(-50%,-50%);min-height:34px;border:1px solid #f4da963d}.pin:before{content:"";width:6px;height:6px;border-radius:50%;background:#ecd6a6;display:inline-block;margin:0 8px 2px 0}.compass{position:absolute;top:17%;right:var(--g);display:grid;place-items:center;pointer-events:none}.compass svg{height:63px;width:63px}.mapfoot{position:absolute;bottom:0;left:0;right:0;padding:10vh var(--g) 4vh;background:linear-gradient(transparent,#0a0d09eb);pointer-events:none}.mapfoot button{pointer-events:auto}.mapfoot .row{gap:24px}.mapfoot p{color:#e0d7c6;font-size:12px;line-height:1.8;letter-spacing:.08em;margin-top:9px}.mapfoot strong{font:24px var(--serif);letter-spacing:.19em}.zoom{position:absolute;right:var(--g);top:48%;display:grid;gap:10px}.zoom button{font:22px Georgia;background:#1d1f17ac}.message{display:grid;place-items:center;color:#e7cda3}#flat{object-fit:contain;width:100%;height:100%;padding:110px 0 125px}#screen{background:#070806;display:grid;place-items:center}video{display:block;max-height:calc(100dvh - 114px);width:100%;margin-top:76px;aspect-ratio:16/9;background:black}#movieError{position:absolute;padding:25px;background:#24241f;max-width:400px;line-height:1.9}
 dialog{border:0;background:var(--back);color:var(--silk);padding:0;margin:0 0 0 auto;max-width:100vw;max-height:100dvh;height:100dvh;width:min(570px,100%);overscroll-behavior:contain}dialog::backdrop{background:#0508057a;backdrop-filter:blur(4px)}.drawerhead{position:sticky;top:0;background:#151712f8;padding:20px 8%;border-bottom:1px solid var(--rule);z-index:1}.drawerhead .en,.gold{color:var(--brass)}article{padding:35px 8% 72px}article h2{font-size:35px;margin:12px 0 21px}article h3{font-weight:500;margin:32px 0 10px;font-size:14px;color:var(--brass);letter-spacing:.2em}article p{line-height:2.05;font-family:var(--serif);font-size:17px;color:#e8e1d5}article p.small,article small{font:13px/1.85 var(--sans);color:#bdb9ae}article a{border-bottom:1px solid var(--rule)}article hr{border:0;border-top:1px solid var(--rule);margin:27px 0}article button{display:flex;align-items:center;justify-content:space-between;gap:15px;width:100%;text-align:left;padding:12px 0;border-bottom:1px solid var(--rule);font:17px var(--serif)}article b{font-weight:normal;color:var(--brass)}article input{width:100%;background:none;border:1px solid var(--rule);padding:14px;color:var(--silk);font-size:16px;margin:12px 0}article li{line-height:1.75;list-style:none;padding:15px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}article ul{padding:0}article li small{display:block;margin-top:5px}article li a{border:0}article li a:after{content:" ↗";color:var(--brass)}details summary{cursor:pointer;letter-spacing:.12em;color:var(--brass);padding:18px 0}#viewer{width:100vw;background:#10110e;overflow:hidden}#lens{height:100%;width:100%;object-fit:contain;touch-action:none;cursor:zoom-in;user-select:none}#viewer .row{position:absolute;bottom:18px;left:50%;background:#10110edd;white-space:nowrap;transform:translateX(-50%);padding:4px 18px;max-width:96vw}#viewer button{min-width:34px}#viewer .close{position:absolute;top:20px;right:24px;background:#171a17e0}#viewer .row span{font:italic 15px Georgia;color:var(--brass)}
 #story:not(.home) #shadow{background:linear-gradient(0deg,#0c0d09ed,#0e130d99 20%,transparent 55%),linear-gradient(90deg,#13160d4a,transparent 56%),linear-gradient(#10160c66,transparent 24%)}
 .rail .arrow svg{width:18px;height:18px}#count{display:none}#err{position:absolute;top:28%;left:var(--g)}.mini{white-space:nowrap}.callout:hover b:before{box-shadow:0 0 0 9px #ffe1ac59}.play svg{fill:currentColor}#still{display:block}.home .callout,.home .select{display:none}.mark{stroke-linejoin:round}#legend{position:absolute;top:16%;left:var(--g);font:15px var(--serif);letter-spacing:.23em;text-shadow:0 1px 4px #191816}#legend span{margin-right:12px}.mini em{font-family:Georgia}.ghost{color:#c7beac}#overlay{position:absolute;inset:0;background:#0c0e0bd6;display:grid;place-items:center}#overlay button{border:1px solid var(--rule);padding:6px 22px}article .unfold{font-size:14px;font-family:var(--sans)}.action span{display:flex;align-items:center}.select{z-index:1}#orbit canvas{display:block}#viewer .row{gap:7px}#lens{transform-origin:50% 50%}
@@ -194,7 +194,14 @@ dialog{border:0;background:var(--back);color:var(--silk);padding:0;margin:0 0 0 
 @media(max-width:360px){#qinLibrary .qbook .qline strong{font-size:17px}#qinLibrary .qline{gap:13px}.mapfoot .row button{font-size:11px}#qinLibrary .qb{letter-spacing:0;gap:6px;padding-inline:14px}}
 @media(max-height:480px) and (orientation:landscape){.select button{font-size:12px;min-height:32px}.copy p{max-width:33em;line-height:1.4}.copy{max-width:65vw}}
 </style>
-</head><body>
+<style id="pond-style">
+#pondPin{z-index:2;display:flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:6px 11px 7px;color:#f7dfad;text-align:left;border:1px solid #f6d495aa;background:#16231ef0;box-shadow:0 2px 16px #08140c4a;line-height:1.35;font:15px/1.35 var(--serif);letter-spacing:.08em;touch-action:manipulation}
+#pondPin[hidden],#pondPin::before{display:none}
+#pondPin small{display:block;font:10px/1.4 var(--sans);letter-spacing:.06em;color:#eee5ce;margin-top:1px}
+#pondPin .pondCompass{display:grid;place-items:center;width:25px;height:25px;border:1px solid #f6d49570;border-radius:50%}
+#pondPin svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+#pondPin:hover,#pondPin:focus-visible{border-color:#ffe4ad;background:#293c30}
+</style></head><body>
 <svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
 <symbol id="forward" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
 <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
@@ -222,11 +229,11 @@ dialog{border:0;background:var(--back);color:var(--silk);padding:0;margin:0 0 0 
 </div></div></section>
 <section id="terrain" aria-label="陵园地形与建筑关系" hidden>
 <div class="fill message" id="wait" role="status">正在展开陵园…</div><div id="orbit"></div><img id="flat" alt="陵园俯视图，北在上" hidden>
-<div id="legend"><span class="gold">◆</span>地表布局推想</div>
+<button class="pin" id="pondPin" type="button" hidden aria-label="古鱼池（位置推想），陵园东北，查看水岸图景" title="古鱼池在本图范围之外，点选进入水岸推演"><span class="pondCompass" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12H20M13 5L20 12L13 19"/></svg></span><span>古鱼池<small>图外 · 位置推想</small></span></button><div id="legend"><span class="gold">◆</span>地表布局推想</div>
 <div class="compass"><svg id="north" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" opacity=".6"/><path d="M32 20 26 48 32 41 38 48Z"/><path d="M32 20 32 41 26 48Z" fill="currentColor"/><text x="32" y="15" text-anchor="middle" font-size="11" fill="currentColor" stroke="none">N</text></svg></div>
 <div class="zoom"><button class="magnify" data-orbit="in" aria-label="拉近">+</button><button class="magnify" data-orbit="out" aria-label="拉远">−</button></div>
 <div class="mapfoot"><div class="inner"><strong>陵园形势</strong><div class="row"><button data-orbit="reset">总览</button><button data-orbit="plan">俯视</button><button data-orbit="hill">封土</button><button data-orbit="court">院落</button><button id="fish" aria-label="进入鱼池推演图景">鱼池 ↗</button><button id="aboutMap" class="gold">读图说明</button></div></div>
-<p id="hint">拖动环绕，滚轮或双指缩放，右键拖动平移。点选地名进入图景。</p></div></section>
+<p id="hint">拖动环绕，滚轮或双指缩放。箭头指向图外东北方的古鱼池，点选地名进入图景。</p></div></section>
 <section id="screen" hidden aria-label="漫游影片"><video id="player" controls playsinline preload="none" aria-label="骊山，秦始皇陵 · 遗址摄影与复原设想"></video>
 <div class="editions" role="group" aria-label="长卷章节">
 <button id="longCut" aria-label="从头播放">骊山长卷 <span>02:30</span></button>
@@ -359,7 +366,7 @@ function read(s){
 const ext=(t,u)=>u?'<a rel="noopener noreferrer" target="_blank" href="'+asText(u)+'">'+asText(t)+'</a>':asText(t)
 const listRefs=a=>a.map(k=>{let [t,kind,loc,u]=ref[k];return '<li>'+ext(t,u)+'<small>'+asText(kind)+'　·　'+asText(loc)+'</small></li>'}).join('')
 const books='<button data-act="catalog">文献与图版 <b>↗</b></button><button data-act="credits">影像来源 <b>↗</b></button>'
-function intro(){read('<span class="gold mini">关于本展</span><h2>骊山之北</h2><p>从封土顶端的草木，到檐下的云纹瓦当，再到封土下的墓室尺度，七组图景从不同距离观察秦始皇陵陵园。</p><h3>如何阅读</h3><p>每章的“考古与复原”说明遗迹、文献和推测之间的距离。影片以公元前 210 年为回溯节点，各处建筑的共存年代仍待考。封土下的主墓室只展示物探估计尺度。</p><h3>山水与画意</h3><p>袁耀的《骊山避暑图》屏绘于清代，题材关乎唐代华清宫。后世绘画可以启发取景，但画中宫苑不能作为秦代建筑的依据。</p><ul>'+listRefs(['S','D1'])+'</ul><h3>作者与机构</h3><p class="small">徐跃家　祝磊　严鑫　陈未<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p>'+books)}
+function intro(){read('<span class="gold mini">关于本展</span><h2>骊山之北</h2><p>从封土顶端的草木，到檐下的云纹瓦当，再到封土下的墓室尺度，七组图景从不同距离观察秦始皇陵陵园。</p><h3>如何阅读</h3><p>每章的“考古与复原”说明遗迹、文献和推测之间的距离。影片以公元前 210 年为回溯节点，各处建筑的共存年代仍待考。封土下的主墓室只展示物探估计尺度。</p><h3>山水与画意</h3><p>袁耀的《骊山避暑图》屏绘于清代，题材关乎唐代华清宫。后世绘画可以启发取景，但画中宫苑不能作为秦代建筑的依据。</p><ul>'+listRefs(['S','D1'])+'</ul><h3>作者与机构</h3><p class="small">徐跃家<br>祝磊<br>严鑫<br>陈未<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p>'+books)}
 function photoCredit(k){
  if(k==='present')return '<p class="small">'+ext('The burial pyramid','https://www.flickr.com/photos/30557460@N05/48043207492/')+' · Scott Edmunds，2019 年 5 月 2 日，'+ext('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')+'，裁切。</p>'
  if(!pics[k])return ''
@@ -396,12 +403,12 @@ function notes(){
 }
 function catalog(){window.showLibrary()}
 function credits(){
- read('<span class="gold mini">影像与素材</span><h2>光影的出处</h2><h3>临潼实景</h3><p>'+ext('The burial pyramid','https://www.flickr.com/photos/30557460@N05/48043207492/')+'</p><p class="small">Scott Edmunds · 2019 年 5 月 2 日 · '+ext('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')+' · 裁切与调色。影片开头及封土图景的当代照片。</p><h3>陵园场景</h3><p class="small">陵园建筑与山水依考古记录和文献推想。古鱼池岸线、水位及植物分布尚未确定。</p><h3>材质与地形</h3><p class="small">地形参考公开高程数据，材质和部分植被取自 CC0 资源。网页三维展示使用 '+ext('Three.js',window.fileURL('图景/Three-LICENSE.txt'))+'。</p><hr><h3>作者与机构</h3><p class="small">徐跃家　祝磊　严鑫　陈未<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p><button data-act="catalog">文献与图版 <b>↗</b></button>')
+ read('<span class="gold mini">影像与素材</span><h2>光影的出处</h2><h3>临潼实景</h3><p>'+ext('The burial pyramid','https://www.flickr.com/photos/30557460@N05/48043207492/')+'</p><p class="small">Scott Edmunds · 2019 年 5 月 2 日 · '+ext('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')+' · 裁切与调色。影片开头及封土图景的当代照片。</p><h3>陵园场景</h3><p class="small">陵园建筑与山水依考古记录和文献推想。古鱼池岸线、水位及植物分布尚未确定。</p><h3>材质与地形</h3><p class="small">地形参考公开高程数据，材质和部分植被取自 CC0 资源。网页三维展示使用 '+ext('Three.js',window.fileURL('图景/Three-LICENSE.txt'))+'。</p><hr><h3>作者与机构</h3><p class="small">徐跃家<br>祝磊<br>严鑫<br>陈未<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p><button data-act="catalog">文献与图版 <b>↗</b></button>')
 }
 
 article.onclick=e=>{const target=e.target.closest('[data-evidence]');if(target)return window.showLibrary(target.dataset.evidence);let a=e.target.closest('[data-act]');if(a)({catalog,intro,credits,cross,watchFromHere})[a.dataset.act]()}
 $('#library').onclick=()=>window.showLibrary()
-$('#aboutMap').onclick=()=>read('<span class="gold mini">读图说明</span><h2>山前的陵园</h2><p>南靠骊山，北向渭河。选择“俯视”后，画面上方为示意北。由内城南部的封土往北，可以看到隔墙和西北院落。点选地名可进入对应的高清图景。</p><h3>地形与尺度</h3><p>三维图用现代区域高程、推拟坡面和建筑体量表达相对位置。城垣据文献尺寸近似放样。为便于比较，图中沿用规整轴向，未校准各门址的实测方位角。“鱼池”可转至水岸推演图景，图中水位和岸线无法据现有资料精确定位。封土下的地宫尺度另见第七章。</p><h3>参照</h3><ul>'+listRefs(['12','23','24','37','38'])+'</ul><button data-act="catalog">文献与图版 <b>↗</b></button>')
+$('#aboutMap').onclick=()=>read('<span class="gold mini">读图说明</span><h2>山前的陵园</h2><p>南靠骊山，北向渭河。选择“俯视”后，画面上方为示意北。由内城南部的封土往北，可以看到隔墙和西北院落。点选地名可进入对应的高清图景。</p><h3>地形与尺度</h3><p>三维图用现代区域高程、推拟坡面和建筑体量表达相对位置。城垣据文献尺寸近似放样。为便于比较，图中沿用规整轴向，未校准各门址的实测方位角。《水经注》卷十九记鱼池在陵东北。箭头所指为本图范围以外的推想方位，随视角转动。古鱼池的秦代岸线和水位尚难确定。点选“古鱼池”可看水岸图景。封土下的地宫尺度另见第七章。</p><h3>参照</h3><ul>'+listRefs(['12','23','24','37','38','W1','W2'])+'</ul><button data-act="catalog">文献与图版 <b>↗</b></button>')
 function below(canvas,az=.52,cut=0,magnification=1,film=false,last=false,gravity=false){
  const g=canvas.getContext('2d'),W=canvas.width,H=canvas.height
  const xs=W/1920,ys=H/1080
@@ -500,10 +507,37 @@ for(let d of [drawer,viewer,cutaway,$('#filmGrid')]){
 }
 let loaded=false
 $('#fish').onclick=()=>window.openChapter(5,0)
+const pondPin=$('#pondPin'),pondArrow=pondPin.querySelector('svg')
+pondPin.onclick=()=>window.openChapter(5,0)
+window.placePond=(w,h,x,y,dx,dy)=>{
+ if(!w||!h)return []
+ const padX=86,short=h<=540,top=short?90:Math.min(170,Math.max(125,h*.195)),bottom=short?89:w<=900?157:125
+ const a=w/2,b=h/2,px=x-a,py=y-b
+ const scale=Math.max(0,Math.min(1,(a-padX)/Math.max(.001,Math.abs(px)),(b-(py<0?top:bottom))/Math.max(.001,Math.abs(py))))
+ let left=a+px*scale,up=b+py*scale
+ if(!short && w<=600 && px>0 && py<0 && Math.abs(py)>Math.abs(px)*.65) up=Math.max(top,Math.min(up,y))
+ if(left>w-143 && up<b+91 && up>b-55)left=w-146
+ if(!short&&left>w-144&&up<top+21)up=top+21
+ if(!short&&left<186&&up<top+25)up=top+25
+ if(short && up<95 && left<245)up=113
+ pondPin.style.left=left+'px';pondPin.style.top=up+'px'
+ pondArrow.style.transform='rotate('+Math.atan2(dy,dx)+'rad)'
+ pondPin.hidden=false
+ return [[left,up,115,51]]
+}
+function placeFlatPond(){
+ const flat=$('#flat')
+ if(flat.hidden||!flat.clientWidth)return
+ const w=flat.clientWidth,h=flat.clientHeight,css=getComputedStyle(flat)
+ const p=parseFloat(css.paddingTop),inner=h-p-parseFloat(css.paddingBottom),side=Math.max(0,Math.min(w,inner))
+ window.placePond(w,h,w/2+side*(1220*1639/2180)/2730,p+(inner-side)/2,1220,-2180)
+}
+window.addEventListener('resize',placeFlatPond)
+$('#flat').addEventListener('load',placeFlatPond)
 function flat(){
- $('#orbit').hidden=true;$('#wait').hidden=true;$('#flat').src=window.fileURL('图景/平面.webp');$('#flat').hidden=false
+ $('#orbit').hidden=true;$('#wait').hidden=true;$('#flat').src=window.fileURL('图景/平面.webp');$('#flat').hidden=false;placeFlatPond()
  $('.compass').hidden=true;all('[data-orbit]').forEach(el=>el.hidden=true)
- $('#hint').textContent='当前显示陵园俯视图，北在上。启用 WebGL 2 后可环绕查看。'
+ $('#hint').textContent='俯视图北向上。古鱼池在图外东北方，箭头仅示推想方位。'
 }
 $('#model').onclick=()=>{
  pageTo('terrain')
@@ -515,7 +549,7 @@ $('#model').onclick=()=>{
   let tmp=document.createElement('canvas').getContext('webgl2')
   if(!tmp)return flat()
   tmp.getExtension('WEBGL_lose_context')?.loseContext()
-  const s=document.createElement('script');s.src=window.fileURL('图景/陵园.js');s.onerror=flat
+  const s=document.createElement('script');s.src=window.fileURL('图景/陵园.js')+(!window.bundle&&/^https?:$/.test(location.protocol)?'?v=pond3':'');s.onerror=flat
   s.onload=()=>{if(!el.querySelector('canvas'))flat();else el.querySelector('canvas').addEventListener('webglcontextlost',flat)}
   document.body.append(s)
   setTimeout(()=>{if(!el.classList.contains('ready'))flat()},18000)
@@ -666,7 +700,7 @@ function show(content,foot){
  m.innerHTML='<div class="qw">'+content+'</div>';b.innerHTML=foot
  m.scrollTop=0;m.focus({preventScroll:true})
 }
-function credits(){return '<div class="qby"><div><b>作者</b><span>徐跃家　祝磊　严鑫　陈未</span></div><div><b>机构</b><span>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）</span></div></div>'}
+function credits(){return '<div class="qby"><div><b>作者</b><span>徐跃家<br>祝磊<br>严鑫<br>陈未</span></div><div><b>机构</b><span>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）</span></div></div>'}
 function home(){
  gi=-1;id=0;all=false;origin=false;term=''
  show(`<div><div class="qtag">秦始皇陵　／　史料库</div><h2>文献与图版</h2><p class="qp">从骊山北麓到封土之下，循七个主题，读古籍、发掘简报与物探记录。</p><div class="qnote">${button('all','全部条目与检索　↗')}</div></div><div class="qbook">${G.map(([title,sub,_,ns],i)=>button('g'+i,`<span class="qnum">${pad(i+1)}</span><strong>${title}</strong><span class="qsmall">${ns.length} 则</span><i>↗</i>`,'qline')).join('')}${credits()}</div>`,button('close','←　返回陵园')+'<span>七部　·　35 则</span>'+button('g0','开卷　→'))
