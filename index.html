@@ -1,0 +1,731 @@
+<!doctype html><html lang="zh-Hans"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#181a16">
+<title>骊山 · 秦始皇陵</title>
+<style>
+:root{--silk:#fbf5e9;--brass:#eacb93;--rule:#eee4c442;--back:#151712;--g:clamp(26px,5.1vw,108px);--serif:"Songti SC",STSong,"Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;--sans:"PingFang SC","Microsoft YaHei",sans-serif;color:var(--silk);font:14px var(--sans);background:var(--back);color-scheme:dark}
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}body{height:100vh;height:100dvh;overflow:hidden}button,a{color:inherit;cursor:pointer;text-decoration:none}button{background:none;padding:0;border:0;font:inherit;letter-spacing:.105em}a:hover,button:hover{color:var(--brass)}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #e8ba6a;outline-offset:5px}button,svg{flex:none}svg{stroke:currentColor;stroke-width:1.35;fill:none;width:22px;height:22px;vertical-align:middle}button:active{opacity:.76}button{min-height:40px}button:disabled{opacity:.4;pointer-events:none}
+[hidden]{display:none!important}.row,header,nav,.brand,.action,.tools,.rail,.arrow,.select,.callout,.magnify,.inner,.epochs,.subtitle{display:flex;align-items:center}.fill,#orbit,main,section{position:absolute;inset:0}section{overflow:hidden}header{position:absolute;top:0;left:0;right:0;z-index:6;justify-content:space-between;padding:clamp(16px,3.8vh,49px) var(--g);background:linear-gradient(#10130eb0,transparent);pointer-events:none}header>*{pointer-events:auto}.brand{gap:14px;text-align:left}.mark{height:42px;width:38px;color:var(--brass);stroke-width:1.5}.brand b{display:block;font:600 20px/1.15 var(--serif);letter-spacing:.22em}.en{font:11px Georgia,serif;letter-spacing:.2em;text-transform:uppercase}.brand .en{display:block;font-size:9px;letter-spacing:.145em;padding-top:6px}nav{gap:clamp(18px,3vw,58px)}nav button{position:relative;font-size:14px;letter-spacing:.15em;text-shadow:0 1px 5px #15160e69}nav button[aria-current=true]:after{content:"";height:1px;background:var(--brass);position:absolute;bottom:0;left:0;right:.15em}.play{display:flex;align-items:center;gap:9px}.play svg{height:19px;width:19px}
+#story{isolation:isolate}#still,#shadow{pointer-events:none}#still{position:absolute;width:100%;height:100%;object-fit:cover;object-position:var(--focus,50%) 50%;transition:opacity .5s;user-select:none}#shadow{background:linear-gradient(0deg,#090c09e8 0%,#12140e89 23%,transparent 52%),linear-gradient(90deg,#11160f80,#13140d2e 43%,transparent 74%),linear-gradient(#0a100e46,transparent 34%)}.tools{position:absolute;right:var(--g);bottom:clamp(144px,20vh,238px);gap:15px}.magnify,.arrow{justify-content:center;width:46px;height:46px;border:1px solid #fbf5e967;border-radius:50%;background:#0e100b26;transition:.25s}.magnify:hover,.arrow:hover,.action:hover i{background:#f0debb;color:#302519;border-color:transparent}.copy{position:absolute;bottom:clamp(150px,21vh,265px);left:var(--g);max-width:65vw;text-shadow:0 2px 17px #1d1d1670}.subtitle{gap:16px;margin-bottom:22px;letter-spacing:.26em;font-size:13px;color:var(--brass)}.subtitle:before{content:"";height:1px;width:36px;background:currentColor}.copy h1{font:400 clamp(48px,min(6.1vw,10vh),122px)/1.18 var(--serif);letter-spacing:.105em;margin-left:-.045em}.home h1{font:400 clamp(100px,min(11vw,18vh),225px)/1 var(--serif);letter-spacing:.18em}.copy p{font:17px/1.75 var(--serif);margin-top:21px;letter-spacing:.09em;max-width:31em}.home p{font-size:clamp(18px,1.5vw,28px);letter-spacing:.23em}.action{gap:15px;margin-top:clamp(24px,4.8vh,69px);font-size:14px;letter-spacing:.22em}.action i{display:grid;place-items:center;height:53px;width:53px;border:1px solid var(--brass);border-radius:50%;color:var(--brass);transition:.25s}.action i svg{width:25px}.action small{font-size:11px;letter-spacing:.12em;color:#e3daca;margin-left:12px}.rail{position:absolute;bottom:clamp(18px,4.8vh,67px);left:var(--g);right:var(--g);gap:clamp(16px,2.9vw,61px);border-top:1px solid var(--rule);padding-top:clamp(10px,2.2vh,27px)}#chapters{display:flex;flex:1;justify-content:space-between;gap:10px}#chapters button{display:flex;align-items:center;gap:10px;position:relative;white-space:nowrap;font:16px var(--serif);letter-spacing:.12em}#chapters b,.numbers{font:italic 15px Georgia;letter-spacing:.06em;color:var(--brass)}#chapters button[aria-current=true]:after{content:"";background:var(--brass);height:2px;position:absolute;top:calc(-1 * clamp(10px,2.2vh,27px) - 1px);left:0;right:0}#chapters button[aria-current=true]{color:var(--brass)}.row{gap:12px}.mini{font-size:12px;letter-spacing:.15em}.rule{height:25px;border-left:1px solid var(--rule)}#indexLabel{gap:9px;display:flex;align-items:center}.select{gap:24px;position:absolute;right:var(--g);top:clamp(90px,13vh,170px);background:rgba(17,20,15,.62);backdrop-filter:blur(12px);padding:2px 20px;border-radius:2px}.select button{font-size:13px;color:#fff9ebba}.select button.selected{color:var(--brass)}.select button.selected:before{content:"";display:inline-block;width:6px;height:6px;background:currentColor;transform:rotate(45deg);margin:0 10px 2px 0}.callout{position:absolute;left:var(--x);top:var(--y);transform:translate(-15px,-50%);gap:8px}.callout b{height:30px;width:30px;border:1px solid #f3dfb4bb;border-radius:50%;background:#1a180e50;display:grid;place-items:center}.callout b:before{content:"";height:8px;width:8px;border-radius:50%;background:var(--silk);box-shadow:0 0 0 5px #ffe1ac33}.callout span,.pin{background:#101710b8;padding:8px 12px;white-space:nowrap;border-radius:2px;font-size:12px;backdrop-filter:blur(8px)}#list{position:absolute;z-index:7;inset:0;overflow:auto;background:#131711fa;padding:4vh var(--g)}.inner{justify-content:space-between;gap:14px}h2{font:400 clamp(30px,4vw,65px)/1.35 var(--serif);letter-spacing:.12em}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:3vh 1.8vw;margin:5vh 0}.tiles button{text-align:left;position:relative;overflow:hidden}.tiles img{width:100%;height:25vh;object-fit:cover;display:block;margin-bottom:14px;transition:.8s}.tiles button:hover img{filter:brightness(1.16)}.tiles strong{font:21px var(--serif);margin-left:18px}
+#terrain{background:radial-gradient(65% 73%,#534938,#171a16)}#orbit{overflow:hidden;opacity:0;transition:opacity .4s}#orbit.ready{opacity:1}#orbit canvas{cursor:grab}#orbit canvas:active{cursor:grabbing}.pin{position:absolute;transform:translate(-50%,-50%);min-height:34px;border:1px solid #f4da963d}.pin:before{content:"";width:6px;height:6px;border-radius:50%;background:#ecd6a6;display:inline-block;margin:0 8px 2px 0}.compass{position:absolute;top:17%;right:var(--g);display:grid;place-items:center;pointer-events:none}.compass svg{height:63px;width:63px}.mapfoot{position:absolute;bottom:0;left:0;right:0;padding:10vh var(--g) 4vh;background:linear-gradient(transparent,#0a0d09eb);pointer-events:none}.mapfoot button{pointer-events:auto}.mapfoot .row{gap:24px}.mapfoot p{color:#e0d7c6;font-size:12px;line-height:1.8;letter-spacing:.08em;margin-top:9px}.mapfoot strong{font:24px var(--serif);letter-spacing:.19em}.zoom{position:absolute;right:var(--g);top:48%;display:grid;gap:10px}.zoom button{font:22px Georgia;background:#1d1f17ac}.message{display:grid;place-items:center;color:#e7cda3}#flat{object-fit:contain;width:100%;height:100%;padding:110px 0 125px}#screen{background:#070806;display:grid;place-items:center}video{display:block;max-height:calc(100dvh - 114px);width:100%;margin-top:76px;aspect-ratio:16/9;background:black}#movieError{position:absolute;padding:25px;background:#24241f;max-width:400px;line-height:1.9}
+dialog{border:0;background:var(--back);color:var(--silk);padding:0;margin:0 0 0 auto;max-width:100vw;max-height:100dvh;height:100dvh;width:min(570px,100%);overscroll-behavior:contain}dialog::backdrop{background:#0508057a;backdrop-filter:blur(4px)}.drawerhead{position:sticky;top:0;background:#151712f8;padding:20px 8%;border-bottom:1px solid var(--rule);z-index:1}.drawerhead .en,.gold{color:var(--brass)}article{padding:35px 8% 72px}article h2{font-size:35px;margin:12px 0 21px}article h3{font-weight:500;margin:32px 0 10px;font-size:14px;color:var(--brass);letter-spacing:.2em}article p{line-height:2.05;font-family:var(--serif);font-size:17px;color:#e8e1d5}article p.small,article small{font:13px/1.85 var(--sans);color:#bdb9ae}article a{border-bottom:1px solid var(--rule)}article hr{border:0;border-top:1px solid var(--rule);margin:27px 0}article button{display:flex;align-items:center;justify-content:space-between;gap:15px;width:100%;text-align:left;padding:12px 0;border-bottom:1px solid var(--rule);font:17px var(--serif)}article b{font-weight:normal;color:var(--brass)}article input{width:100%;background:none;border:1px solid var(--rule);padding:14px;color:var(--silk);font-size:16px;margin:12px 0}article li{line-height:1.75;list-style:none;padding:15px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}article ul{padding:0}article li small{display:block;margin-top:5px}article li a{border:0}article li a:after{content:" ↗";color:var(--brass)}details summary{cursor:pointer;letter-spacing:.12em;color:var(--brass);padding:18px 0}#viewer{width:100vw;background:#10110e;overflow:hidden}#lens{height:100%;width:100%;object-fit:contain;touch-action:none;cursor:zoom-in;user-select:none}#viewer .row{position:absolute;bottom:18px;left:50%;background:#10110edd;white-space:nowrap;transform:translateX(-50%);padding:4px 18px;max-width:96vw}#viewer button{min-width:34px}#viewer .close{position:absolute;top:20px;right:24px;background:#171a17e0}#viewer .row span{font:italic 15px Georgia;color:var(--brass)}
+#story:not(.home) #shadow{background:linear-gradient(0deg,#0c0d09ed,#0e130d99 20%,transparent 55%),linear-gradient(90deg,#13160d4a,transparent 56%),linear-gradient(#10160c66,transparent 24%)}
+.rail .arrow svg{width:18px;height:18px}#count{display:none}#err{position:absolute;top:28%;left:var(--g)}.mini{white-space:nowrap}.callout:hover b:before{box-shadow:0 0 0 9px #ffe1ac59}.play svg{fill:currentColor}#still{display:block}.home .callout,.home .select{display:none}.mark{stroke-linejoin:round}#legend{position:absolute;top:16%;left:var(--g);font:15px var(--serif);letter-spacing:.23em;text-shadow:0 1px 4px #191816}#legend span{margin-right:12px}.mini em{font-family:Georgia}.ghost{color:#c7beac}#overlay{position:absolute;inset:0;background:#0c0e0bd6;display:grid;place-items:center}#overlay button{border:1px solid var(--rule);padding:6px 22px}article .unfold{font-size:14px;font-family:var(--sans)}.action span{display:flex;align-items:center}.select{z-index:1}#orbit canvas{display:block}#viewer .row{gap:7px}#lens{transform-origin:50% 50%}
+@media(max-width:1120px){#chapters button{font-size:14px;gap:6px;letter-spacing:.03em}.rail{gap:17px}.rail .row{gap:6px}.arrow{width:41px;height:41px}#indexLabel .mini{display:none}}
+@media(max-width:900px),(max-height:520px){#chapters{display:none}.rail .row{margin-left:auto}#count{display:block}.rail .rule{display:none}#indexLabel .mini{display:block}.mapfoot .row{gap:12px}.mapfoot .inner{align-items:flex-start;flex-direction:column;gap:6px}.mapfoot{padding-bottom:2.5vh}.mapfoot p{margin:0}.compass{top:16%}.tiles{grid-template-columns:repeat(2,1fr)}.tiles img{height:18vh}.tiles strong{margin-left:9px;font-size:18px}}
+@media(max-width:710px){
+:root{--g:5.25vw}header{padding:20px var(--g)}.brand{gap:8px}.mark{width:29px;height:35px}.brand b{font-size:17px;letter-spacing:.12em}.brand .en{display:none}nav{gap:4vw}nav button{font-size:13px;letter-spacing:.05em}.play{gap:4px}.play svg{width:14px}.copy{max-width:87vw;bottom:max(127px,17vh)}.copy h1{font-size:clamp(37px,10.3vw,59px)}.home h1{font-size:clamp(84px,23vw,135px)}.copy p{font-size:16px;letter-spacing:.04em;line-height:1.6;margin-top:16px;max-width:21em}.home p{font-size:17px;letter-spacing:.12em}.subtitle{margin-bottom:17px;gap:10px;font-size:12px}.subtitle:before{width:22px}.rail{padding-top:13px;bottom:max(17px,env(safe-area-inset-bottom))}.rail .row{gap:14px}.tools{bottom:max(127px,17vh);gap:8px}.magnify{width:42px;height:42px}.action{margin-top:24px;font-size:13px;gap:10px}.action i{width:43px;height:43px}.action small{display:none}.callout span{display:none}.callout b{width:34px;height:34px}.select{top:83px;padding:0 14px;gap:18px}.select button{font-size:12px}.tiles{gap:26px 14px}.tiles button{font-size:12px}.tiles strong{font-size:16px}.tiles img{height:clamp(110px,17vh,180px);margin-bottom:9px}#list{padding-top:20px}.compass svg{width:48px;height:48px}.mapfoot strong{font-size:20px}.mapfoot .row{gap:5.3vw;font-size:13px}.mapfoot p{font-size:11px}#legend{font-size:12px}.pin{padding:6px 8px;font-size:11px}.mapfoot{background:linear-gradient(transparent,#0a0d09d9 50%,#0a0d09)}#viewer .row{padding:2px 11px}#viewer button{min-width:30px}article h2{font-size:30px}.drawerhead{padding-top:12px;padding-bottom:12px}.drawerhead .en{font-size:10px}}
+@media(max-width:480px){.brand b{letter-spacing:.08em;font-size:16px}.play svg{display:none}nav{gap:3.4vw}nav button{font-size:12px}.brand{gap:5px}.mapfoot .row{gap:4vw}#story:not(.home) .callout{display:none}.subtitle{letter-spacing:.16em}.copy p{font-size:15px}.mapfoot .row button{letter-spacing:.05em}}
+@media(max-width:367px){.mark{display:none}.rail{gap:12px}#count{font-size:12px}.mapfoot .row{gap:2.5vw}}
+@media(max-height:630px){.copy{bottom:98px}.rail{bottom:13px;padding-top:9px}.tools{bottom:98px}.copy h1{font-size:41px}.home h1{font-size:73px}.subtitle{margin-bottom:8px}.copy p{margin-top:9px;font-size:15px}.action{margin-top:12px}.action i{width:39px;height:39px}.select{top:70px}.mapfoot p{display:none}.mapfoot .inner{flex-direction:row;align-items:center}.mapfoot strong{font-size:18px}header{padding:10px var(--g)}.compass{top:23%}.tiles img{height:27vh}#legend{top:23%}#chapters button[aria-current=true]:after{top:-10px}video{margin-top:52px;max-height:calc(100dvh - 54px)}}
+@media(max-height:460px){.copy{bottom:76px}.tools{bottom:76px}.copy p{font-size:14px}.copy h1{font-size:33px}.home h1{font-size:51px}.subtitle,.callout,.brand .en{display:none}.rail{bottom:6px;padding-top:6px}.select{top:57px}.action{margin-top:5px}.select button{min-height:34px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+@media(min-width:1180px){.tiles{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:1100px){#chapters{display:none}.rail .row{margin-left:auto}#count{display:block}.rail .rule{display:none}#indexLabel .mini{display:block}}
+#cutaway[open]{width:100vw;display:grid;grid-template-rows:auto 1fr auto;background:#101719}
+#cutaway .inner,.cutbar{padding:1.8vh var(--g);letter-spacing:.12em}#grotto{width:100%;height:100%;min-height:0;object-fit:contain;align-self:center}
+.cutbar{background:#111817;border-top:1px solid var(--rule);padding-bottom:3vh}.cutbar p{font:15px/1.8 var(--serif);color:#ece1c9}
+#adjust,#adjust label{display:flex;align-items:center;gap:20px;white-space:nowrap}#adjust{gap:5vw;padding-top:12px}#adjust label{flex:1}#adjust input{flex:1;width:70px;accent-color:#d8b27a;height:28px}
+.cutview .callout{display:none}
+@media(max-width:710px){.select{gap:0;justify-content:space-around;max-width:90vw;padding:0 7px}.select button{padding:0 6px;min-width:40px;letter-spacing:.05em}.select button.selected:before{display:none}.select button.selected{border-bottom:1px solid}.cutbar p{font-size:13px}#adjust{display:grid;gap:4px}#adjust label{display:grid;grid-template-columns:85px 1fr;gap:6px}#adjust input{width:100%}#cutaway[open]{grid-template-rows:auto 1fr auto}.cutview #still{object-position:59% 29%!important;height:68%;object-fit:cover}.cutview{background:#12191a}}
+@media(max-height:480px){#cutaway .inner{position:absolute;width:calc(100% - 2 * var(--g));top:0;z-index:2}#cutaway[open]{grid-template-rows:1fr auto}.cutbar p{display:none}#adjust{padding-top:0;display:flex;font-size:12px;gap:12px}#adjust label{display:flex;gap:6px}#adjust input{width:45px}.cutbar{padding:0 var(--g)}.copy .subtitle{display:flex;font-size:10px;margin-bottom:5px}.home .subtitle{display:none}}
+.methods{display:flex;gap:1.3em;align-items:center;margin:0 0 7px;font:16px var(--serif)}.methods button{color:#cbc7ba;padding:5px 0;border-bottom:1px solid transparent}.methods button[aria-pressed=true]{color:#efd0a3;border-bottom-color:#d5ab72}.methods strong{font-weight:400;letter-spacing:.06em;color:#f2dfb9}@media(max-width:710px),(max-height:480px){.methods{font-size:13px;gap:10px;letter-spacing:0;flex-wrap:wrap}.methods strong{letter-spacing:0}.methods button{min-height:30px;padding:2px 0}}
+@media(max-width:610px){.mapfoot .inner .row{display:flex;gap:0;justify-content:space-between;width:100%}.mapfoot .row button{font-size:clamp(11px,3.22vw,14px);padding-inline:0;letter-spacing:0}.mapfoot .inner{flex-direction:column;align-items:start}.mapfoot strong{font-size:17px}}
+#invitation{display:flex;align-items:center;gap:clamp(20px,3.7vw,78px)}
+#story:not(.home) #longFilm{display:none}
+#longFilm{display:flex;gap:11px;align-items:center;letter-spacing:.14em;white-space:nowrap;margin-top:clamp(24px,4.8vh,69px)}
+#longFilm svg{width:15px;height:15px;fill:var(--brass);stroke:none}
+#longFilm .numbers{font-style:normal}
+#listAlbum{margin-left:auto;margin-right:1.4vw;color:var(--brass)}
+#screen{display:flex;flex-direction:column;justify-content:center;padding:clamp(86px,11.2vh,134px) 0 max(8px,env(safe-area-inset-bottom));background:#070806}
+#screen video{flex:none;margin:0;max-height:none;height:min(56.25vw,calc(100dvh - clamp(86px,11.2vh,134px) - 83px - env(safe-area-inset-bottom)));object-fit:contain}
+#screen .editions{padding:0 var(--g);width:100%;display:flex;align-items:center;gap:clamp(14px,2vw,46px);min-height:67px}
+.editions button{display:flex;align-items:center;gap:8px;color:#d3c7b4;border-bottom:1px solid transparent}
+.editions button[aria-pressed=true]{color:var(--brass);border-color:currentColor}
+.editions button span{font:14px Georgia;letter-spacing:.04em}
+#cueBox{display:flex;align-items:center;margin-left:auto;position:relative;gap:9px;max-width:100%}
+#cueBox svg{width:13px;color:var(--brass);pointer-events:none;position:absolute;right:2px}
+#cues{font:14px var(--sans);letter-spacing:.08em;background:#070806;color:var(--silk);border:none;border-bottom:1px solid var(--rule);border-radius:0;height:40px;appearance:none;-webkit-appearance:none;padding:0 24px 0 0;cursor:pointer}
+#cueBox span{color:var(--brass)}
+#gallery[open]{width:100%;height:100dvh;display:flex;flex-direction:column;padding:0 var(--g) max(18px,env(safe-area-inset-bottom));background:radial-gradient(ellipse at 32% 35%,#302e25 0,#161712 56%,#10120e 100%);color:var(--silk)}
+.ghead{min-height:clamp(70px,11vh,128px);border-bottom:1px solid var(--rule);flex:none}
+.ghead strong{font:normal 21px var(--serif);letter-spacing:.22em}
+.ghead .en{flex:1;opacity:.76}
+.ghead .row{gap:clamp(12px,1.8vw,38px)}
+.ghead #folio{font:italic 18px Georgia;letter-spacing:.03em;white-space:nowrap}
+.gbody{display:grid;grid-template-columns:minmax(0,1fr) clamp(286px,21vw,398px);gap:clamp(28px,4vw,110px);align-items:center;flex:1;min-height:0;padding:clamp(16px,3vh,48px) 0}
+#plate{display:block;width:100%;aspect-ratio:16/9;max-height:100%;margin:auto;position:relative;cursor:zoom-in;touch-action:pan-y;outline-offset:3px}
+#plate img{display:block;width:100%;height:100%;object-fit:contain;transition:opacity .3s;user-select:none}
+#plate i{position:absolute;bottom:4%;right:3%;width:41px;height:41px;background:#11120ecc;border-color:#fff8e666}
+#plate i svg{width:16px;height:16px}
+#plateStatus{position:absolute;top:46%;left:50%;transform:translate(-50%,-50%);color:#e1cba9}
+.gnotes{max-height:100%;overflow:auto;padding:5px 10px 8px 3px;scrollbar-width:thin;scrollbar-color:#907d5f transparent}
+.gnotes h2{font:normal clamp(37px,3.4vw,78px)/1.35 var(--serif);letter-spacing:.12em;margin:12px 0 16px}
+#plateNote{font:clamp(16px,1.22vw,22px)/1.82 var(--serif);letter-spacing:.045em;color:#eee7da}
+.gnotes p{font:13px/1.8 var(--sans);color:#cbc1b1}
+#watchPlate{display:flex;justify-content:space-between;align-items:center;width:100%;gap:12px;padding:1.15em 0;margin:1.5em 0;border-block:1px solid var(--rule);color:var(--brass)}
+.gnotes a{border-bottom:1px solid var(--rule)}
+#plateSource{margin-bottom:8px}
+.gnotes details{margin-top:10px}
+.gnotes summary{font-size:13px;padding:9px 0}
+.gnotes details p{font-size:12px}
+#plateTabs{flex:none;display:grid;grid-template-columns:repeat(7,1fr);gap:1.5vw}
+#plateTabs button{display:flex;gap:clamp(6px,.85vw,18px);align-items:center;text-align:left;font:17px var(--serif);color:#d4ccbb;padding:2.8vh 0;border-top:1px solid var(--rule);white-space:nowrap}
+#plateTabs button[aria-pressed=true]{color:var(--brass);box-shadow:inset 0 1px 0 var(--brass);border-color:var(--brass)}
+#plateTabs button:hover{color:var(--brass)}
+@media(max-width:1080px){#plateTabs button{font-size:14px;letter-spacing:.03em}#plateTabs .numbers{font-size:13px}#plateTabs{gap:1vw}.gbody{gap:2.8vw}}
+@media(max-width:840px) and (orientation:portrait),(max-width:600px){
+ #gallery[open]{gap:16px}.ghead{min-height:61px}.ghead .en{display:none}.ghead .row{margin-left:auto;gap:11px}.ghead strong{font-size:17px}.ghead #folio{font-size:15px}.ghead button{width:36px;height:36px;min-height:36px}.ghead .rule{display:none}
+ .gbody{display:flex;flex-direction:column;padding:0;gap:17px;overflow-y:auto;align-items:stretch}
+ #plate{flex:none;max-height:none}
+ .gnotes{overflow:visible;padding:0 2px 6px;max-height:none}.gnotes h2{font-size:34px;margin:9px 0}.gnotes p{font-size:12px}.gnotes .mini{font-size:11px}
+ #watchPlate{margin:14px 0;padding:12px 0}
+ #plateTabs button{justify-content:center;padding:10px 0 0}#plateTabs button span:last-child{display:none}#plateTabs .numbers{font-size:16px}
+}
+@media(max-width:710px){
+ #invitation{gap:4vw}#longFilm{margin-top:24px;font-size:13px;letter-spacing:.07em;gap:6px}#longFilm .numbers{font-size:13px}
+ #screen .editions{flex-wrap:wrap;justify-content:space-between;gap:6px;padding-block:10px;font-size:13px}
+ #cueBox{order:2;margin-left:0;justify-content:space-between;width:100%;margin-top:8px}#cues{font-size:13px}#screen video{height:min(56.25vw,calc(100dvh - 200px))}
+ #listAlbum{font-size:13px;letter-spacing:.02em}
+}
+@media(max-width:480px){nav{gap:3.05vw}#invitation{gap:5vw}#longFilm svg{display:none}#longFilm{gap:6px}}
+@media(max-width:375px){.mark{display:none}#invitation{gap:3vw}.home .action{letter-spacing:.05em;gap:6px}.home .action i{width:36px;height:36px}#longFilm{gap:4px;font-size:12px}#longFilm .numbers{font-size:12px}.home .tools{gap:6px}.home .tools button{width:34px;height:34px;min-height:34px}.ghead .row{gap:6px}.ghead strong{font-size:15px;letter-spacing:.04em}}
+@media(max-height:630px){#longFilm{margin-top:12px}#screen{padding-top:62px}#screen .editions{min-height:55px}#screen video{height:min(56.25vw,calc(100dvh - 125px - env(safe-area-inset-bottom)))}}
+@media(max-height:460px){#longFilm{margin-top:5px}}
+@media(max-height:540px) and (orientation:landscape){
+ #screen{padding:56px 0 max(3px,env(safe-area-inset-bottom))}
+ #screen video{height:calc(100dvh - 104px - env(safe-area-inset-bottom))}
+ #screen .editions{min-height:42px;flex-wrap:nowrap;font-size:12px;padding-block:0;gap:14px}
+ .editions button{white-space:nowrap;gap:5px}.editions button span{font-size:12px}
+ #cueBox{order:0;width:auto;margin-top:0;margin-left:auto}#cueBox span{display:none}#cues{font-size:12px}
+ #gallery[open]{padding-bottom:max(5px,env(safe-area-inset-bottom));gap:0}.ghead{min-height:52px}.ghead .arrow,.ghead .close{width:34px;height:34px;min-height:34px}.ghead strong{font-size:16px}
+ .gbody{display:grid;grid-template-columns:minmax(0,1fr) 32%;gap:2.4vw;padding:10px 0}.gnotes{max-height:100%;overflow:auto}.gnotes h2{font-size:23px;margin:4px 0}.gnotes .mini{font-size:10px}.gnotes p{font-size:11px}#plateNote{font-size:13px}#watchPlate{font-size:12px;padding:8px 0;margin:9px 0}
+ #plateTabs button{font-size:12px;letter-spacing:0;padding:5px 0;min-height:34px}#plateTabs .numbers{font-size:12px}
+}
+
+#watchPlate{white-space:nowrap}
+@media(min-width:660px) and (max-width:840px) and (orientation:portrait){#plateTabs button span:last-child{display:inline;font-size:13px}#plateTabs .numbers{font-size:12px}.gnotes h2{font-size:40px}.gnotes p{font-size:14px}#plateNote{font-size:18px}}
+@media(max-height:540px) and (orientation:landscape){#watchPlate{letter-spacing:0;gap:5px}#watchPlate .numbers{font-size:12px;letter-spacing:0}}
+@media(max-width:600px) and (orientation:landscape){#watchPlate{font-size:11px}#watchPlate .numbers{font-size:11px}.gbody{grid-template-columns:minmax(0,1fr) 36%}.gnotes{padding-right:4px}#plate{margin:0 auto}}
+@media(max-width:480px) and (orientation:landscape){#cueBox{font-size:10px}.editions button span{display:none}#cues{font-size:11px;padding-right:15px}#filmAlbum{display:none}#story.home .copy{max-width:74vw}}
+
+#browseFilm{color:var(--brass);min-height:38px}
+#browseFilm svg{width:16px;height:16px}
+#filmGrid[open]{position:fixed;inset:0;margin:0;width:100%;height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr);overflow:hidden;max-width:none;background:linear-gradient(154deg,#25261e,#141610 62%,#10120e);color:var(--silk)}
+#filmTop{display:flex;align-items:center;gap:1.4rem;padding:clamp(15px,3vh,32px) var(--g);border-bottom:1px solid var(--rule)}
+#filmTop h2{font:500 clamp(22px,2.2vw,40px) var(--serif);letter-spacing:.16em;margin:0}
+#filmTop span{font:14px var(--sans);letter-spacing:.12em;color:var(--brass)}
+#filmTop .close{margin-left:auto}
+#filmFrames{overflow:auto;overscroll-behavior:contain;padding:0 var(--g) calc(40px + env(safe-area-inset-bottom));scrollbar-color:#b59a6a #161812}
+#filmFrames h3{display:flex;align-items:center;gap:1.2em;color:var(--silk);font:500 clamp(16px,1.3vw,23px) var(--serif);letter-spacing:.16em;margin:1.8em 0 .9em}
+#filmFrames h3:before{content:attr(data-pos);color:var(--brass);font:italic .9em Georgia}
+#filmFrames h3:after{content:'';flex:1;height:1px;background:var(--rule)}
+.reelStrip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(14px,1.4vw,30px)}
+.reelStrip button{display:block;width:100%;padding:0;text-align:left;line-height:1.5;letter-spacing:.05em;min-width:0}
+.reelStrip i{display:block;aspect-ratio:16/9;position:relative;background-color:#171811;background-repeat:no-repeat}
+.reelStrip i:after{content:'';position:absolute;inset:0;border:1px solid #ffffff21;transition:border-color .2s}
+.reelStrip button:is(:hover,:focus-visible,[aria-current]) i:after{border:2px solid var(--brass)}
+.reelStrip button[aria-current] i:before{content:'当前';position:absolute;top:0;left:0;background:var(--brass);color:#11150d;font-size:11px;letter-spacing:.12em;padding:3px 9px}
+.reelStrip b{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 9px;font:500 clamp(14px,1.1vw,21px) var(--serif);margin-top:10px}
+.reelStrip small{color:var(--brass);font:13px Georgia;letter-spacing:.03em;font-variant-numeric:tabular-nums}
+@media(max-width:1140px){.reelStrip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:880px){.reelStrip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:690px){#filmTop{gap:12px;padding-block:10px}#filmTop span{font-size:12px;letter-spacing:.04em}#filmTop h2{font-size:19px}.reelStrip{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.reelStrip b{display:block;font-size:14px;margin-top:7px}.reelStrip small{display:block;margin-top:4px;font-size:12px}#filmFrames h3{margin-top:20px}#browseFilm svg{display:none}}
+@media(max-width:740px) and (orientation:portrait){#browseFilm{order:2}#cueBox{order:3;width:auto;flex:1;justify-content:flex-end;margin:0 0 0 6px;min-width:0}#cueBox span{display:none}#cues{max-width:100%}#filmAlbum{order:1}#screen .editions{display:grid;grid-template-columns:max-content 1fr max-content;align-items:center;row-gap:8px;column-gap:4px}#longCut{grid-area:1/1;justify-self:start}#shortCut{grid-area:1/2;justify-self:center}#filmAlbum{grid-area:1/3;justify-self:end}#browseFilm{grid-area:2/1;justify-self:start}#cueBox{grid-area:2/2/3/4;justify-self:stretch}#cues{width:100%}}
+@media(max-height:480px) and (orientation:landscape){#screen .editions{gap:9px}#browseFilm svg,#browseFilm span{display:none}#filmTop{padding-block:3px}#filmTop .close{min-height:36px;height:36px;width:36px}}
+@media(max-width:550px) and (orientation:landscape){#filmAlbum{display:none}#cues{max-width:36vw}}
+</style><style>
+#qinLibrary{--lpaper:#faf4e7;--link:#eacb93;--lhair:#ede3c338;--ls:"Songti SC",STSong,"Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;--lg:clamp(22px,6vw,120px);position:fixed;inset:0;width:100%;height:100vh;height:100dvh;max-width:none;max-height:none;padding:0;margin:0;border:0;background:#151812;color:var(--lpaper);overflow:hidden;font:14px/1.7 "PingFang SC","Microsoft YaHei",sans-serif;color-scheme:dark}
+#qinLibrary[open]{display:flex;flex-direction:column}
+#qinLibrary *{box-sizing:border-box}#qinLibrary button,#qinLibrary a{text-decoration:none;cursor:pointer;border:0;background:none;color:inherit;letter-spacing:.06em;padding:0;font:inherit;min-height:42px}#qinLibrary button:focus-visible,#qinLibrary a:focus-visible{outline:1px solid var(--link);outline-offset:-2px}#qinLibrary button:hover,#qinLibrary a:hover{color:var(--link)}#qinLibrary h2,#qinLibrary p{margin:0}#qinLibrary .qt,#qinLibrary .qb,#qinLibrary .qline,#qinLibrary .qend{display:flex;align-items:center;gap:clamp(12px,2.4vw,44px)}
+#qinLibrary .qt,#qinLibrary .qb{padding:10px var(--lg);border-bottom:1px solid var(--lhair);flex-shrink:0;background:#151812}#qinLibrary .qt{padding-top:max(10px,env(safe-area-inset-top))}#qinLibrary .qt b{font:20px var(--ls);letter-spacing:.2em}#qinLibrary .qt a,#qinLibrary .qend a{margin-left:auto;display:inline-flex;align-items:center;color:var(--link)}
+#qinLibrary .qt .qx{border:1px solid var(--lhair);border-radius:50%;width:42px;font:26px Georgia}
+#qinLibrary .qb{border:0;border-top:1px solid var(--lhair);padding-bottom:max(10px,env(safe-area-inset-bottom));justify-content:space-between}
+#qinLibrary .qb span,#qinLibrary .qnum{font:italic 15px/1.5 Georgia;color:var(--link);letter-spacing:.08em}
+#qinLibrary .qm{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:clamp(24px,5vh,78px) var(--lg);scrollbar-width:thin;scrollbar-color:#aa966755 transparent;outline:0}
+#qinLibrary .qw{max-width:1500px;margin:auto;display:grid;gap:6vw;grid-template-columns:minmax(0,4fr) minmax(0,5fr);align-items:start}
+#qinLibrary h2{font:normal clamp(34px,3.7vw,70px)/1.31 var(--ls);letter-spacing:.1em;margin:12px 0 22px}#qinLibrary .qtag{color:var(--link);letter-spacing:.22em;font-size:12px}
+#qinLibrary .qp{font:17px/1.95 var(--ls);letter-spacing:.035em;color:#eee8da;max-width:36em;overflow-wrap:anywhere}
+#qinLibrary .qimage{width:100%;display:block;cursor:zoom-in}#qinLibrary img{display:block;width:100%;height:auto;box-shadow:0 12px 42px #0003}
+#qinLibrary .qsmall{color:#c4c1b6;font:13px/1.8 "PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:.04em;overflow-wrap:anywhere}
+#qinLibrary .qcap{margin-top:12px;display:flex;gap:10px;justify-content:space-between;align-items:baseline}
+#qinLibrary .qline{width:100%;text-align:left;border-bottom:1px solid var(--lhair);padding:clamp(11px,1.75vh,25px) 0}#qinLibrary .qline strong{font:normal clamp(16px,1.35vw,24px)/1.45 var(--ls);letter-spacing:.05em}#qinLibrary .qline i{margin-left:auto;color:var(--link);font:20px Georgia}
+#qinLibrary .qline .qsmall{margin-left:auto;text-align:right;max-width:35%}#qinLibrary .qline .qsmall+i{margin-left:0}
+#qinLibrary .qbook .qline strong{font-size:clamp(20px,1.8vw,34px);letter-spacing:.13em}
+#qinLibrary .qby{margin-top:30px;color:#d5cfc1;font:14px/1.9 var(--ls)}#qinLibrary .qby div{display:grid;grid-template-columns:3em 1fr;gap:1em;margin:6px 0}#qinLibrary .qby b{font:12px/2.2 sans-serif;letter-spacing:.22em;color:var(--link)}
+#qinLibrary .qsearch{width:100%;background:none;color:var(--lpaper);border:0;border-bottom:1px solid var(--lhair);padding:8px 0 13px;font-size:16px;border-radius:0}#qinLibrary .qsearch::placeholder{color:#beb6a5;font-size:14px;letter-spacing:.08em}
+#qinLibrary .qlead{font:normal clamp(26px,2.48vw,45px)/1.46 var(--ls);margin:12px 0 14px;letter-spacing:.06em}
+#qinLibrary .qpair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.8vw;margin-top:3.4vh}#qinLibrary .qpair button{text-align:left;display:grid;grid-template-columns:minmax(0,1fr);min-width:0;align-content:start;gap:10px}#qinLibrary .qpair strong{font:normal 17px/1.55 var(--ls)}
+#qinLibrary .qtext{font:normal clamp(18px,1.55vw,27px)/1.8 var(--ls);margin:12px 0 24px;overflow-wrap:anywhere}
+#qinLibrary .qref{margin-top:26px;padding-top:19px;border-top:1px solid var(--lhair)}#qinLibrary .qref p{font:16px/1.75 var(--ls);margin-bottom:9px}#qinLibrary .qend{margin-top:9px}#qinLibrary .qnote{margin-top:32px}#qinLibrary .qnote button{color:var(--link);margin-right:15px}
+#qinLibrary .qzoom{position:absolute;inset:0;background:#100f0cfa;overflow:auto;overscroll-behavior:contain;z-index:2;display:flex;padding:60px 12px 16px}
+#qinLibrary .qzoom img{margin:auto;flex:none;width:max(96vw,1000px);height:auto;align-self:flex-start;cursor:zoom-out}
+#qinLibrary .qzoom button{position:fixed;right:20px;top:max(8px,env(safe-area-inset-top));padding:0 15px;background:#151812;color:var(--link);z-index:3}
+#qinLibrary .qzoom[hidden]{display:none}
+@media(max-width:880px){#qinLibrary .qw{grid-template-columns:100%;gap:22px;max-width:660px}#qinLibrary .qbook .qline{padding:11px 0}#qinLibrary .qbook .qby{margin-top:22px}#qinLibrary .qt,#qinLibrary .qb{font-size:13px;gap:12px}#qinLibrary .qt b{font-size:16px;letter-spacing:.08em}#qinLibrary .qm{padding-top:24px;padding-bottom:30px}#qinLibrary .qpair{gap:16px;margin-top:20px}#qinLibrary .qp{font-size:16px;line-height:1.8}#qinLibrary .qline .qsmall{font-size:12px}#qinLibrary .qpair strong{font-size:15px}#qinLibrary h2{margin:7px 0 11px;font-size:30px}#qinLibrary .qline .qwho{display:none}#qinLibrary .qcap{font-size:12px;margin-top:9px}#qinLibrary .qby{font-size:13px}#qinLibrary .qt{padding-bottom:6px}#qinLibrary .qb{padding-top:5px}#qinLibrary .qtag{font-size:11px}#qinLibrary .qtext{font-size:18px;margin-bottom:18px}#qinLibrary .qlead{margin:7px 0 9px;font-size:24px}}
+@media(max-width:410px){#qinLibrary .qt b{display:none}#qinLibrary .qt,#qinLibrary .qb{font-size:12px;gap:9px}#qinLibrary .qb span{font-size:13px}#qinLibrary .qt{padding-inline:16px}#qinLibrary .qbook .qline strong{font-size:18px}#qinLibrary .qline .qsmall{max-width:28%}}
+#qinLibrary button.qcross{color:var(--link);font:italic 15px Georgia;min-height:28px;letter-spacing:.02em}
+</style>
+<style>
+#qinLibrary h2.qlead{font-size:clamp(27px,2.5vw,42px);line-height:1.44;letter-spacing:.07em}
+#qinLibrary .qnote{margin-top:20px}
+#qinLibrary .qline{white-space:normal}
+#qinLibrary .qline strong{min-width:0}
+#qinLibrary .qline .qnum,#qinLibrary .qline i{flex:none}
+#qinLibrary .qbook .qline .qsmall{white-space:nowrap}
+#qinLibrary .qline .qsmall{min-width:0;overflow-wrap:anywhere}
+#qinLibrary .qpair img{width:100%;object-fit:contain}
+#qinLibrary .qzoom img{max-width:none}
+#qinLibrary .qline,#qinLibrary .qw>div{min-width:0}
+#qinLibrary .qzoom{touch-action:pan-x pan-y pinch-zoom}
+#qinLibrary .qtag{line-height:1.9}
+#qinLibrary .qref p{overflow-wrap:anywhere}
+#drawer [data-evidence] b{font:14px/1.45 Georgia;white-space:nowrap}
+#drawer [data-evidence] span{font-size:16px}
+#drawer details{margin-top:26px}
+#drawer details summary{font:16px var(--serif);letter-spacing:.13em}
+#drawer p+p{margin-top:14px}
+@media(max-width:740px) and (orientation:portrait){
+ #screen .editions{grid-template-columns:auto 1fr;grid-template-rows:auto auto}
+ #browseFilm{grid-area:1/2;justify-self:end} #cueBox{grid-area:2/1/3/3;margin:0}
+}
+@media(max-width:440px){.select button{min-width:36px;font-size:12px;padding:0 4px}.mapfoot .row button{letter-spacing:0}.select button.selected{padding-top:1px}}
+@media(max-width:360px){#qinLibrary .qbook .qline strong{font-size:17px}#qinLibrary .qline{gap:13px}.mapfoot .row button{font-size:11px}#qinLibrary .qb{letter-spacing:0;gap:6px;padding-inline:14px}}
+@media(max-height:480px) and (orientation:landscape){.select button{font-size:12px;min-height:32px}.copy p{max-width:33em;line-height:1.4}.copy{max-width:65vw}}
+</style>
+</head><body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<symbol id="forward" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="notes" viewBox="0 0 24 24"><path d="M2.5 4.5Q7 3 12 6q5-3 9.5-1.5v15Q17 18 12 21q-5-3-9.5-1.5ZM12 6v15"/></symbol>
+</defs></svg>
+<header><button class="brand" id="home" aria-label="秦始皇陵首页">
+<svg class="mark" viewBox="0 0 40 44" aria-hidden="true"><path d="M2 38.5V7l18-5 18 5v31.5Zm4-4L16 21h8l10 13.5M2 28l10-12h16l10 12M2 19l8-8h20l8 8M12 34.5l6-9h4l6 9M20v5"/></svg>
+<span><b>秦始皇陵</b><span class="en">Mausoleum of Qin</span></span></button>
+<nav aria-label="主导航"><button id="scenes">图景</button><button id="model">三维陵园</button><button id="library">史料</button><button class="play" id="film"><svg viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></svg>影片</button></nav></header>
+<main>
+<section id="story" class="home" aria-label="陵园图景">
+<img id="still" fetchpriority="high" alt="骊山与陵园全景"><div class="fill" id="shadow"></div>
+<div id="err" role="status" hidden>图景未能载入，请将网页和图景目录放在一起。</div>
+<div class="copy" aria-live="polite"><div class="subtitle"></div><h1>骊山</h1><p></p>
+<div id="invitation"><button class="action"><i><svg><use href="#forward"/></svg></i><span></span></button>
+<button id="longFilm" aria-label="播放骊山长卷，150秒"><svg viewBox="0 0 24 24"><path d="M5 3v18l15-9Z"/></svg>看长卷<span class="numbers">02:30</span></button></div></div>
+<div class="tools"><button class="magnify" id="expand" title="放大图景" aria-label="放大图景"><svg viewBox="0 0 24 24"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+<button class="magnify" id="info" title="阅读图景说明" aria-label="阅读图景说明"><svg><use href="#notes"/></svg></button></div>
+<div class="select" aria-label="选择视角"></div>
+<button class="callout"><b></b><span></span></button>
+<div class="rail"><button id="indexLabel" aria-label="图景索引"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3Zm11 0h7v7h-7ZM3 14h7v7H3Zm11 0h7v7h-7Z"/></svg><span class="mini">图景索引</span></button>
+<span id="count" class="numbers"></span><span class="rule"></span><div id="chapters"></div><div class="row">
+<button class="arrow" id="prev" aria-label="上一章"><svg style="transform:rotate(180deg)"><use href="#forward"/></svg></button>
+<button class="arrow" id="next" aria-label="下一章"><svg><use href="#forward"/></svg></button>
+</div></div></section>
+<section id="terrain" aria-label="陵园地形与建筑关系" hidden>
+<div class="fill message" id="wait" role="status">正在展开陵园…</div><div id="orbit"></div><img id="flat" alt="陵园俯视图，北在上" hidden>
+<div id="legend"><span class="gold">◆</span>地表布局推想</div>
+<div class="compass"><svg id="north" viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" opacity=".6"/><path d="M32 20 26 48 32 41 38 48Z"/><path d="M32 20 32 41 26 48Z" fill="currentColor"/><text x="32" y="15" text-anchor="middle" font-size="11" fill="currentColor" stroke="none">N</text></svg></div>
+<div class="zoom"><button class="magnify" data-orbit="in" aria-label="拉近">+</button><button class="magnify" data-orbit="out" aria-label="拉远">−</button></div>
+<div class="mapfoot"><div class="inner"><strong>陵园形势</strong><div class="row"><button data-orbit="reset">总览</button><button data-orbit="plan">俯视</button><button data-orbit="hill">封土</button><button data-orbit="court">院落</button><button id="fish" aria-label="进入鱼池推演图景">鱼池 ↗</button><button id="aboutMap" class="gold">读图说明</button></div></div>
+<p id="hint">拖动环绕，滚轮或双指缩放，右键拖动平移。点选地名进入图景。</p></div></section>
+<section id="screen" hidden aria-label="漫游影片"><video id="player" controls playsinline preload="none" aria-label="骊山，秦始皇陵 · 遗址摄影与复原设想"></video>
+<div class="editions" role="group" aria-label="长卷章节">
+<button id="longCut" aria-label="从头播放">骊山长卷 <span>02:30</span></button>
+<button id="browseFilm" aria-haspopup="dialog" aria-controls="filmGrid"><svg viewBox="0 0 20 20"><path d="M1 1h7v7H1zM12 1h7v7h-7zM1 12h7v7H1zM12 12h7v7h-7z"/></svg>分镜<span></span></button>
+<label id="cueBox"><span class="mini">跳至</span><select id="cues" aria-label="跳转影片章节"></select><svg viewBox="0 0 14 9"><path d="M1 1l6 6 6-6"/></svg></label>
+
+</div><div id="movieError" hidden>播放遇到问题。<a class="gold" target="_blank" rel="noopener">单独打开影片 ↗</a></div></section>
+</main>
+<div id="list" role="dialog" aria-modal="true" aria-label="图景索引" hidden><div class="inner"><h2>图景索引</h2><button class="magnify close" aria-label="关闭索引"><svg><use href="#x"/></svg></button></div><div class="tiles"></div></div>
+<dialog id="filmGrid" aria-labelledby="gridTitle">
+<div id="filmTop"><h2 id="gridTitle">分镜选览</h2><span id="gridEdition"></span><button class="close magnify" aria-label="返回影片"><svg><use href="#x"/></svg></button></div>
+<div id="filmFrames"></div></dialog>
+<dialog id="drawer" aria-label="阅读"><div class="inner drawerhead"><span class="en">Mount Li　 /　 Field Notes</span><button class="magnify close" aria-label="关闭阅读"><svg><use href="#x"/></svg></button></div><article></article></dialog>
+<dialog id="viewer" aria-label="图景细览"><img id="lens" alt="" draggable="false"><button class="magnify close" aria-label="关闭大图"><svg><use href="#x"/></svg></button><div class="row"><button id="minus" aria-label="缩小">−</button><span>100%</span><button id="plus" aria-label="放大">＋</button><button id="fit">适应窗口</button><button id="full">全屏</button></div></dialog>
+<dialog id="cutaway" aria-label="封土下的空间尺度">
+<div class="inner"><span>封土之下　<span class="gold">物探解读</span></span><button class="magnify close" aria-label="关闭剖面"><svg><use href="#x"/></svg></button></div>
+<canvas id="grotto" width="1920" height="1080" aria-label="封土轮廓和墓室、开挖范围的比例示意"></canvas>
+<div class="cutbar">
+<div class="methods"><button id="elec" aria-pressed="true">电法反演</button><button id="grav" aria-pressed="false">重力拟合</button><strong id="boxLabel" aria-live="polite">约 80 × 50 × 15 米</strong></div><p id="origins"></p>
+<div id="adjust"><label>旋转<input id="orbitAngle" type="range" min="-180" max="180" value="30"></label><label>剖切封土<input id="slice" type="range" value="0" min="-230" max="230"></label><label>放大<input id="zoomCut" type="range" min="90" max="360" value="100"></label><button class="gold" id="cutreset">复位</button></div>
+</div></dialog>
+<dialog id="qinLibrary" aria-label="秦始皇陵史料库">
+<div class="qt"><b>骊山</b><button type="button" data-q="home">史料目录</button><a target="_blank" rel="noopener" data-pdf>考据图录 PDF ↗</a><button type="button" class="qx" data-q="close" aria-label="关闭史料库">×</button></div>
+<div class="qm" tabindex="-1"></div>
+<div class="qb"></div>
+<div class="qzoom" aria-label="放大图版" role="dialog" hidden><button type="button" data-q="shrink">收起图版　×</button></div>
+</dialog>
+<script>
+'use strict'
+const $=s=>document.querySelector(s),all=s=>Array.from(document.querySelectorAll(s))
+window.fileURL=path=>{
+ const map=window.bundle
+ if(!map)return path
+ const cache=window.blobURLs||(window.blobURLs=Object.create(null))
+ let name=path
+ if(!map[name]&&!cache[name]&&name.endsWith('-s.webp'))name=name.replace('-s.webp','.webp')
+ if(cache[name])return cache[name]
+ const body=map[name]
+ if(!body)return path
+ const type={webp:'image/webp',mp4:'video/mp4',pdf:'application/pdf',txt:'text/plain;charset=utf-8',js:'text/javascript;charset=utf-8',blend:'application/octet-stream'}[name.split('.').pop()]
+ const chunks=[]
+ for(let i=0;i<body.length;i+=262144){
+  const str=atob(body.slice(i,i+262144)),part=new Uint8Array(str.length)
+  for(let k=0;k<str.length;k++)part[k]=str.charCodeAt(k)
+  chunks.push(part)
+ }
+ cache[name]=URL.createObjectURL(new Blob(chunks,{type}));delete map[name]
+ return cache[name]
+}
+const ref={"11": ["2009年度秦始皇帝陵园考古勘探简报", "论文转录", "2009年度勘探收获，图一前", ""], "12": ["秦始皇陵园2000年度勘探简报", "论文转录", "《考古与文物》2002，地势段", ""], "14": ["秦始皇陵园水工程新认识", "论文转录", "朱思红，《考古与文物》2007，第68至71页", ""], "15": ["秦始皇帝陵园内外城东门之间附属建筑遗址2022年发掘简报", "论文转录", "《文物》2024 年第 6 期，第 31–40 页。链接为出版摘要，柱距据正文转录，第 33 页图三待核", "https://detail.youzan.com/show/goods?alias=3nt1q11xjinxvqc"], "16": ["秦始皇帝陵北部西侧建筑遗址的性质及相关问题", "论文转录", "孙伟刚，《考古》2012年第6期", ""], "17": ["秦始皇陵西侧“丽山飤官”建筑遗址清理简报", "论文转录", "《文博》1987年第6期，墙体描述、苇席痕迹与图十四题注", ""], "22": ["秦始皇帝陵内城陵寝建筑勘探简报", "论文转录", "秦始皇帝陵博物院，2012，摘要与结语", ""], "23": ["秦始皇帝陵园的城垣建制", "论文转录", "王红艳，《大众考古》2024，城垣概况及五角形排水管道", ""], "24": ["秦始皇帝陵园北门勘探简报", "论文转录", "《文物》2010，外城与内城北门遗址", "https://doi.org/10.13619/j.cnki.cn11-1532/k.2010.06.003"], "25": ["秦始皇陵园内城南墙试掘简报", "论文转录", "《考古与文物》2002，结语及廊面遗物记录", ""], "29": ["秦始皇帝陵的物探考古调查——“863”计划秦始皇陵物探考古进展情况的报告", "论文转录", "段清波，西北大学学报，2005，封土现状及“验证了墓室范围、大小”段", "https://doi.org/10.16152/j.cnki.xdxbsk.2005.01.014"], "31": ["秦始皇陵地宫宇宙射线缪子吸收成像模拟研究", "苏宁等，《物理学报》71 卷 6 期，2022 年", "064201，第 3.1 节、图 3 与表 1，几何与材料假定", "https://wulixb.iphy.ac.cn/cn/article/pdf/preview/10.7498/aps.71.20211582.pdf#page=5"], "34": ["秦始皇陵封土建筑探讨——兼释“中成观游”", "论文转录", "段清波，《考古》2006，封土内木构建筑讨论", ""], "37": ["浅谈秦始皇帝陵园的“正墓位”规划问题", "论文转录", "付建，《四川文物》2026，门道与封土范围", ""], "38": ["再议秦始皇帝陵墓方向与陵园方向——墓向与陵向二元结构并存的秦始皇帝陵园", "论文转录", "孙伟刚、曹龙，《考古与文物》2012，内城北部建筑群", ""], "S": ["司马迁《史记》卷六《秦始皇本纪》", "古籍网络转录", "始皇三十七年九月及葬事段", "https://www.quanxue.cn/ls_zhengshi/shiji/shiji06.html"], "H1": ["《汉书》卷三十六《楚元王传》", "古籍网络转录", "刘向论薄葬段", "https://www.quanxue.cn/ls_zhengshi/hanshu/hanshu47.html"], "H2": ["《汉书》卷五十一《贾邹枚路传》", "古籍网络转录", "贾山论秦段", "https://www.quanxue.cn/ls_zhengshi/hanshu/hanshu62.html"], "M0": ["秦始皇帝陵博物院 · 秦始皇帝陵", "博物院官网", "核心区导览", "https://www.bmy.com.cn/pitmausoleum.html"], "M1": ["秦始皇帝陵博物院 · 秦五角排水管道", "博物院官网", "材质与形制", "https://www.bmy.com.cn/impor_collections/428.html"], "M2": ["秦始皇帝陵博物院 · 秦绳纹板瓦", "博物院官网", "尺寸、出土地与铺瓦法", "https://www.bmy.com.cn/impor_collections/429.html"], "M3": ["秦始皇帝陵博物院 · 秦云纹瓦当", "博物院官网", "时代、材质及纹样", "https://www.bmy.com.cn/impor_collections/430.html"], "P3": ["Yang 等，Qin structural timbers and the First Emperor’s Mausoleum", "出版方全文", "Antiquity 2025，第1284至1286页图1至3", "https://doi.org/10.15184/aqy.2025.10172"], "P5": ["Jie Shi，Incorporating All for One: The First Emperor’s Tomb Mound", "出版方摘要", "Early China 2014，出版方摘要，限摘要", "https://doi.org/10.1017/eac.2014.14"], "D1": ["故宫博物院 · 袁耀骊山避暑图屏", "博物院官网", "新00017031，题款、年代与画意", "https://www.dpm.org.cn/collection/paint/228702.html"], "D2": ["故宫博物院 · 袁耀骊山避暑图轴", "博物院检索目录", "新00196930，目录名称与预览图", "https://www.dpm.org.cn/ess/fully.html?category_id=90&tpl_file=fully_search&pagesize=11&kw=%E9%AA%8A%E5%B1%B1"], "W1": ["《水经注》卷十九", "古籍网络转录", "渭水右径新丰县故城北段", "https://www.guoxuemeng.com/guoxue/4334.html"], "W2": ["段清波《秦始皇帝陵园相关问题研究》", "学位论文转录", "西北大学，2007，鱼池段", ""], "Q8": ["Zhao 等，秦陵大气汞雷达探测", "Scientific Reports，2020", "引言及结论，地宫尺度引述与汞浓度观测", "https://doi.org/10.1038/s41598-020-67305-x"], "B1": ["太和殿", "故宫博物院", "清代重建形制与檐下斗栱", "https://www.dpm.org.cn/explore/building/236465.html"], "B2": ["Construction of Chuandou Timber Houses in Southwest China", "西南穿斗民居研究", "引言，引用 Klaus 对柱承檩的说明", "https://dergipark.org.tr/tr/download/article-file/1174511"], "B3": ["黔东南苗族民居的穿斗木构", "日本建筑学会，2017", "英文摘要，柱与水平枋", "https://doi.org/10.3130/aija.82.383"], "18": ["秦始皇陵北二、三、四号建筑遗迹", "赵康民，《文物》1979 年第 12 期", "论文转录，北侧建筑遗存清理记录", ""], "21": ["秦始皇帝陵陵寝建筑探析", "张卫星，《秦始皇帝陵博物院》辑刊，2012 年", "论文转录，朝寝与院落性质讨论", ""], "27": ["高精度重力测量探测秦始皇帝陵地宫", "袁炳强等，《地球科学》30 卷 4 期，2005 年", "论文转录，第 498 页摘要及第 501 页拟合结果", ""], "28": ["综合地球物理方法在探测秦始皇帝陵地宫中的应用", "刘士毅等，《工程地球物理学报》1 卷 3 期，2004 年", "论文转录，图 5c 电阻率反演解释段", ""], "I1": ["The Qin Shi Huang Mausoleum", "ICOMOS，世界遗产评估文件，1987 年 4 月", "第 441 号，英文第 1 页的封土描述", "https://whc.unesco.org/archive/advisory_body_evaluation/441.pdf"], "X1": ["秦始皇帝陵园外城东门遗址", "新华社，2022 年 1 月", "外城东门门址照片，与两门之间的附属建筑分开阅读", "https://www.news.cn/local/2022-01/26/c_1128300885.htm"]},pics={}
+const chapters=[["封土","树草木以象山","从坡脚到丘顶，疏树与草簇之间露出黄土。","《史记》在葬事段写下“樹草木以象山”。《汉书》所载贾山之言也提到“上成山林”。段清波在 2005 年的报告里，把当时可见的封土描述为覆斗形，南北 355 米、东西 345 米、高 55 米。","报告量到的是当时露出地表的部分。画面借用这组底边尺度，起伏、土层色泽、浅沟与植物密度均为推想。封土内部的阶梯结构研究，不能用来确定外表有几级台阶。","S H2 29 34 P5 P3 I1",[["slope","远望","封土北坡",0.55,0.52],["woods","林隙","坡面与草木",0.56,0.48],["present","2019 年","封土摄影 · 2019",0.51,0.4]]],["城与院","两重城垣","越过封土向北，院落在中间的通道两侧展开。","内外两重夯土城垣沿南北方向展开。封土居内城南部，北部西侧集中分布建筑遗迹。北门勘探记录了内城北墙的两处门址和外城北墙的一处门址。","勘探简报与复原研究对西北建筑群范围的测算有别。这里展示通道和两侧院落的关系。建筑数量、墙高、屋顶和门楼依一种设想呈现，不能据此判断各处同时建成。","11 16 18 21 22 23 24 25",[["wide","全景","西北院落",0.72,0.68],["vista","城垣","内城南部",0.48,0.53],["walk","廊下","廊庑与柱列",0.49,0.48,"廊与院","从廊下望出去，树影跨过门槛，落到院子里。"]]],["东门","外城东门","从台阶走向檐下，内外两列柱子疏密有别。","内城东门与外城东门之间，道路两侧留有夯土建筑。2022 年发掘集中在路南。第四组有大小两类圆形柱洞，直径约 0.5 米和 0.2 米。大柱洞 ZD10 至 ZD12 相邻间距为 3.2、5.2 米，小柱洞 ZD16 至 ZD18 为 2.9、3.1 米。","画面取第四组。发掘者推测为南北向庑殿式建筑。这里只按两段记录安排相邻柱距。其余柱位、台高、坡度、梁架节点及材色均为推拟。出版摘要将南侧四组统称为廊庑式高台建筑。第 33 页图三的原图尚待核对。简报的粉色草拌泥墙皮属于第二组，青砖包边属于第三组。","15 23 25 B1 B2 B3 X1",[["gate","门址","外城东门",0.51,0.54,"外城东门","高台上辟一门一道，门内传来一线天光。"],["entry","入门","由东向西",0.56,0.52,"跨过东门","跨入门道，望向城垣之间的道路。"],["leaf","门扇","门板与横木",0.61,0.42,"门扇近观","横木压住一列木板，光从门缝照进来。"],["road","地面","地上通道踩踏面",0.51,0.64,"足下的路","第一组建筑的通道里，夯土面从中部微微隆起。"],["arcade","柱列","通道纵深",0.43,0.58,"柱列之间","循着一列木柱，看日光在地上留下断续的阴影。"],["step","台前","第四组建筑推想",0.67,0.56,"两门之间","走向第四组建筑的檐下，观察夹道两侧的柱列。"]]],["瓦当","檐下云纹","一列筒瓦伸到檐口，云纹收在圆形的当面之内。","秦始皇帝陵博物院的板瓦说明记载，板瓦凹面向上叠压，筒瓦扣在行缝上。东门间附属建筑的发掘简报列出多型云纹瓦当，其中有当面直径 16.2 厘米的记录。","博物院的绳纹板瓦出自鱼池遗址。这里借它解释铺瓦方法。画面中的云纹参考同类器物，未逐件测绘，瓦列的搭接、烧成色差与磕痕均为推想。","M2 M3 15",[["cloud","当面","云纹瓦当",0.53,0.51],["eaves","瓦列","筒瓦与檐口",0.67,0.19],["ridge","梁檩","木构架示意",0.56,0.42,"檐下仰望","从下方看梁与檩，屋盖的重量如何传到柱头？"]]],["陵西","器与日常","窗棂透进的侧光，照亮陶壶肩上的一道弦纹。","陵西“丽山飤官”建筑遗址的清理简报记有粉红色墙面。图十四题注列有陶盆、陶壶等生活用具，部分器物的记录还涉及井内环境。","这间屋子想象的是陵西地表建筑的使用情景。案几、窗棂、器物的组合和位置不能从出土记录逐件还原。这些器具只用于描绘日常生活，寝殿和墓室的陈设仍待考。","17 S H1 31",[["frame","室内","陵西生活用器",0.58,0.68],["pots","陶壶","器身与口沿",0.51,0.4],["clay","陶色","壶肩弦纹",0.61,0.31]]],["鱼池","水岸之间","从低处望向骊山，水面把远山和岸边的草木隔开。","有关陵园水工程的研究讨论防洪、排水与北部鱼池。墙基下另有成组埋设的五角形陶排水管。","古鱼池的形成有不同解释，秦时岸线、水位与水生植物分布仍待考。画面采用一处想象的岸边视点。网页不把出土器物直接安置到未发掘的水岸场景中。","14 M1 W1 W2",[["lake","水面","古鱼池南岸方向",0.6,0.51],["bank","近岸","岸边草木",0.14,0.59,"草丛之间","近处草穗低垂，水面在林带与山脚之间展开。"]]],["地宫","封土之下","主墓室尚未发掘。透过封土，查看物探估计的空间尺度。","不同的物探方法给出了不同的墓室尺度。段清波在 2005 年的报告中，将开挖范围与墓室分开说明。重力反演的开挖范围约为东西 170 米、南北 145 米。电法反演的墓室底部约为东西 80 米、南北 50 米，高约 15 米。","图中虚线是推测的古代开挖范围投影，金色轮廓是墓室尺度示意。按该报告的标高换算，以封土东侧海拔约 494 米的地表为零，顶、底标高约 475、460 米，分别低约 19、34 米。19 米是两处标高之差。报告另一段有“顶深15米”的表述，两处口径未能统一。直壁、居中关系、山形与地表水平化都是图解假设。2020 年的汞研究另引墓室顶距周围地表约 30 米的说法。两文选取的地表基准是否一致尚难确定，默认图按标高差绘制。切换到重力拟合方案时，为方便比较，仅对齐两种方案的顶面中心，不推断其埋深。","27 28 29 31 Q8 S",[["path","墓道","东墓道坡降示意",0.56,0.42,"循坡而下","物探报告提及东墓道的坡降。地面、土壁和光线均为推想。"],["floor","地面","墓道地坪推想",0.53,0.61,"贴近地坪","低处的光照出地坪起伏，墓道铺地的做法仍然不明。"],["door","羡门","外羡门闭合假说",0.53,0.39,"下外羡门","《史记》写“閉中羨，下外羨門”。门体如何闭合，尚无定论。"],["sill","门槛","门下接合假说",0.59,0.47,"门下的缝隙","靠近门下，试想门体、地面和两侧支承如何相接。"],["below","物探剖面","墓室估计范围",0.58,0.54]]]]
+const texts={"wide":{"title":"陵园整体视点","refs":["S01","S02","S29"],"kind":"空间推演","observe":"以山前整体视点建立陵园的空间骨架，门道切开两道城垣，封土与院落形成两处不同的重心。","limit":"这是研究推演中的整体视点。文物遗址分布区远大于城垣围合的范围，建筑高度、林木、晨雾和镜头高度均属推想。"},"present":{"title":"封土旧影","refs":["S35","S17"],"kind":"遗址摄影","observe":"今天的封土掩映在树冠背后。沿近处草坪向远处辨认，才看得出隆起的轮廓。","limit":"Scott Edmunds 摄于 2019 年 5 月 2 日。照片经裁切与调色，仅记录拍摄时的地貌和植被。"},"vista":{"title":"两重城垣与整体格局","refs":["S02","S04","S01"],"kind":"空间推演","observe":"从整体鸟瞰回到陵园东侧，辨认内外城垣、东门和道路共同限定的进入方向。","limit":"只取空间关系。图中门址高低、墙面颜色、路宽和屋舍的完工程度还不能逐一确定，不能将整体鸟瞰当作已测总平面。"},"gate":{"title":"外城东门","refs":["S26","S02"],"kind":"门址推演","observe":"2021 年的发掘在外城东门辨认出夯土台基和门道，门道经过抹泥整平。","limit":"早期勘探的 77 米与 22.4 米指门址平面。眼前的门洞、柱身与屋面是依通行需要补出的局部方案。"},"entry":{"title":"由东向西","refs":["S26","S04"],"kind":"通行推演","observe":"跨过门道，视线从檐下的暗部移向两座东门之间的道路。发掘报告将道路与建筑基址分别记述。","limit":"投影、开门角度、远景高度和道路的连续长度都只是这一视点的设定。"},"leaf":{"title":"门板与横木","refs":["S26","S28"],"kind":"构造推演","observe":"外城东门有残存彩绘的报道。另一个地点，门间第二组建筑出土的草拌泥墙皮上见粉色彩绘。","limit":"这幅近景中的木材、横木和门板接合方式属于构造推演。彩绘的原有色泽和具体分布仍不清楚。"},"road":{"title":"鱼脊形踩踏面","refs":["S06","S27","S04"],"kind":"遗迹与推演","observe":"门间南侧第一组东西向通道，踩踏面宽 5.1 米。简报记载的地面厚度为 0.05 至 0.25 米。","limit":"厚度不能换算成拱高。画面把横坡起伏画出来，既不外推至门间主路，也不用它推定地下墓道的地坪。"},"arcade":{"title":"廊下的纵深","refs":["S06","S27","S05"],"kind":"廊屋假说","observe":"地面与柱洞给出人在廊下通行的线索。沿柱列看向尽头，光亮与阴影交错落在路面上。","limit":"木柱的连续排列、梁架和屋面是对通行空间的推演。第四组的柱洞间距另见资料，不能挪作这里的柱网。"},"ridge":{"title":"梁与檩","refs":["S25","S07","S05"],"kind":"木构推演","observe":"从檐下向上看，横梁、檩木和瓦面构成一套遮蔽通道的假设。","limit":"本址柱头做法尚无定论。本图省略缺少依据的斗栱细节，也未将整座建筑定为穿斗式。"},"step":{"title":"两门之间","refs":["S03","S05","S28"],"kind":"上部推演","observe":"第四组建筑有上下两层基槽。上层长约 30 米、宽约 15 米。柱洞中心距也随位置变化。","limit":"基槽不等于檐口。第四组柱洞不能拼成连续的等距柱网。画面表现一段可能的檐下空间。"},"walk":{"title":"廊与院","refs":["S08","S09","S29"],"kind":"院落推演","observe":"孙伟刚研究的内城西北建筑群，九条通道分出十进院落。通道把庭院分开，也把它们联系起来。","limit":"这里取一个廊下视点理解内外联系，未把建筑认定为寝殿。柱材、间数和树影为设想。"},"eaves":{"title":"屋面与出檐","refs":["S25","S07"],"kind":"构件比较","observe":"板瓦铺陈，筒瓦覆盖接缝。视线沿檐口移动，能看到陶瓦与承托木件的关系。","limit":"馆藏构件可供比较形制。整坡屋面的坡度、出檐深度与瓦片排列为推演。"},"cloud":{"title":"一枚云纹瓦当","refs":["S07","S25"],"kind":"纹饰推演","observe":"瓦端朝向檐外，纹饰在斜光中显出深浅。以馆藏秦云纹瓦当为同类构件参照。","limit":"当面形态、残损位置与陶色经过造型处理。单件馆藏不能证明它在某一座门或廊上的位置。"},"frame":{"title":"器与日常","refs":["S30","S10"],"kind":"陈设推演","observe":"陵西“丽山飤官”建筑遗址简报的图十四题注列有陶壶与陶盆。这里试排一组器物，观察室内的使用尺度。","limit":"题注可供器类比较。木案、格窗、室内位置与器物组合皆为想象，不能据此判定西北院落的房间功能。"},"pots":{"title":"陶壶与浅器","refs":["S30"],"kind":"器类参照","observe":"收口、高肩的器形与浅腹敞口的器皿并置，比较不同容器的轮廓。","limit":"原图版尚待查验。画中比例、胎色与磨耗为比较而设，未对应出土编号。"},"clay":{"title":"陶胎的近处","refs":["S30"],"kind":"材质推演","observe":"侧光落在肩部的弦纹上，线条在背光处渐渐隐去。","limit":"题注只保留器类线索。口沿的形状、表面划痕和器身纹路都不能作为器物测绘记录。"},"bank":{"title":"草丛间的岸线","refs":["S11","S31","S14"],"kind":"水岸推演","observe":"《水经注》把鱼池写在陵的东北，考古简报又提到古鱼池南岸。近处草穗、远处疏林，示意水陆交界的变化。","limit":"《史记》的草木记载指向封土。尚无可定位至这片池岸的秦代珍稀植物名录，图中只示草本、灌丛和乔木层次。"},"lake":{"title":"鱼池与排水","refs":["S12","S13","S11","S31"],"kind":"水岸推演","observe":"朱思红将鱼池解释为蓄水池。馆藏秦五角排水管道另见平底、厚壁和粗绳纹，可与水工研究对读。","limit":"水位、沟渠及岸线均未定形。地表水体与馆藏管道之间的连接没有在图中指定。"},"slope":{"title":"树草木以象山","refs":["S17","S16","S18","S32"],"kind":"地表推演","observe":"段清波 2005 年报告描述的覆斗形封土南北长 355 米、东西宽 345 米、高 55 米。不同调查和模拟采用了不同的尺寸。","limit":"这些数值各有测量或模拟背景。内部的台阶式墙状夯土台不能直接画成外露台阶，画面也不据此确定原高。"},"woods":{"title":"林缘草木","refs":["S14","S15","S32"],"kind":"植被推演","observe":"《史记》写“樹草木以象山”。将低草、裸土和零星木本交错，保留坡面的起伏与山前的林缘。","limit":"古籍未给出密度、树种或株距。坡面色差、草丛与远山雾气均属情境设定。"},"path":{"title":"东墓道的坡降","refs":["S33","S24"],"kind":"地下推演","observe":"物探考古报告提及东墓道向墓室延伸的坡降。视点顺坡下行，试从墓道一端观察门的位置。","limit":"只取下降这一空间关系。断面、坡度、覆顶、土壁和照明均属假设。主墓室尚未发掘。"},"floor":{"title":"贴近地坪","refs":["S33","S06"],"kind":"地下推演","observe":"把视点降到近地处，观察一段缓坡。地上通道有鱼脊形的记载，地下地坪则留有更大的未知。","limit":"这里用土面、碎粒与小幅起伏表达坡度。墓道铺地材料、平整工艺和使用痕迹不能据地表廊道推定。"},"door":{"title":"下外羡门","refs":["S24","S33"],"kind":"闭合假说","observe":"“閉中羨，下外羨門。”把“下”读作向下闭合的动作，试作一套能沿两侧落下的门体。","limit":"文字未交代门的形制。门板、石边、滑槽和做法都是一种可能，同一句也不能证明有两道同制木门。"},"sill":{"title":"门槛的接合","refs":["S24"],"kind":"闭合假说","observe":"抵近下缘，观察门体闭合时与两侧支承和地面相接的方式。","limit":"门板、门槛、石材分缝与光源均为展示这套闭合假说而设，暂无原位构件可据。"},"below":{"title":"封土之下","refs":["S19","S20","S18","S21","S34"],"kind":"物探示意","observe":"重力拟合提出约 50 × 40 × 10 米的估计，电阻率反演提出约 80 × 50 × 15 米的估计。可在剖面图中切换比较。","limit":"两组数据描述同一研究对象的不同解释。《史记》有水银百川的记载，封土上空汞观测不能指明地下河道、器物或棺椁的位置。"}}
+const scene=$('#story'),still=$('#still'),player=$('video'),drawer=$('#drawer'),article=$('article'),viewer=$('#viewer'),lens=$('#lens')
+const num=i=>String(i+1).padStart(2,'0'),url=(n,small=false)=>window.fileURL('图景/'+n+(small?'-s':'')+'.webp')
+let ch=-1,angle=0,key='wide',page='story',seq=0,returnFocus
+const asText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+function pageTo(to){
+ if(to!=='screen')player.pause()
+ page=to
+ all('main section').forEach(el=>el.hidden=el.id!==to)
+ ;['scenes','model','film'].forEach((a,i)=>$('#'+a).setAttribute('aria-current',String(to===['story','terrain','screen'][i])))
+ if(!$('#list').hidden)hideList()
+}
+function position(){
+ if(ch<0||scene.hidden)return
+ let w=scene.clientWidth,h=scene.clientHeight,a=Math.max(w/16,h/9),[, ,txt,x,y]=chapters[ch][6][angle]
+ let f=Number(still.style.getPropertyValue('--focus').replace('%',''))/100
+ let xx=x*16*a-(16*a-w)*f,yy=y*9*a-(9*a-h)/2
+ let pin=$('.callout')
+ pin.style.setProperty('--x',xx+'px');pin.style.setProperty('--y',yy+'px')
+ pin.hidden=xx<24||xx>w-(innerWidth<=710?24:146)||yy<115||yy>h-137||(yy>$('.copy').offsetTop-24&&xx<$('.copy').offsetLeft+$('.copy').offsetWidth+45)||(yy<$('.select').offsetTop+66&&xx>$('.select').offsetLeft-130)
+}
+function choose(i,j=0){
+ ch=i;angle=j;pageTo('story')
+ const home=i===-1,c=chapters[i],view=home?['wide','','陵园全景',.506,.55]:c[6][j],recent=view[0]==='present',cut=view[0]==='below',kind=texts[view[0]].kind
+ scene.classList.toggle('home',home)
+ $('.subtitle').textContent=home?'陕西 · 临潼':num(i)+'　'+c[0]+'　/　'+kind
+ $('h1').textContent=home?'骊山':recent?'封土旧影':view[5]||c[1]
+ $('.copy p').textContent=home?'秦始皇陵 · 遗址摄影与复原设想':recent?'摄于 2019 年 5 月。封土掩映在树冠之后。':view[6]||c[2]
+ $('.action span').innerHTML=home?'进入图景<small>七章</small>':cut?'旋转与剖切':'考古与复原'
+ $('.action use').setAttribute('href',home||cut?'#forward':'#notes')
+ const pick=$('.select');pick.replaceChildren()
+ pick.hidden=home||c[6].length===1;scene.classList.toggle('cutview',cut)
+ if(!home)c[6].forEach((v,k)=>{const b=document.createElement('button');b.classList.toggle('selected',k===j);b.setAttribute('aria-pressed',k===j);b.textContent=v[1];b.onclick=()=>{choose(i,k);$('.select button.selected').focus()};pick.append(b)})
+ $('#count').textContent=home?'序　／　07':num(ch)+'　／　07'
+ all('#chapters button').forEach((b,k)=>b.setAttribute('aria-current',String(k===i)))
+ $('.callout span').textContent=view[2];$('.callout').setAttribute('aria-label',view[2])
+ key=view[0]
+ const src=url(key,Math.max(innerWidth,innerHeight*16/9)*devicePixelRatio<=1350),run=++seq
+ const focus=Math.round(100*Math.max(.18,Math.min(.82,view[3])))
+ const show=()=>{
+  if(run!==seq)return
+  still.style.setProperty('--focus',focus+'%')
+  still.alt=view[2]+('，'+kind)
+  still.src=src;still.style.opacity='1';$('#err').hidden=true;$('#expand').disabled=false;position()
+ }
+ if(still.getAttribute('src')===src){show();return}
+ const preload=new Image()
+ preload.onload=show;preload.onerror=()=>{if(run===seq){$('#err').hidden=false;still.style.opacity=0}}
+ $('#expand').disabled=true;$('.callout').hidden=true;still.style.opacity='.42'
+ preload.src=src
+}
+window.openChapter=(i,j=0)=>choose(i,j)
+addEventListener('resize',position)
+function skip(d){choose(ch<0?d>0?0:chapters.length-1:(ch+d+chapters.length)%chapters.length)}
+chapters.forEach((c,i)=>{
+ let b=document.createElement('button');b.innerHTML='<b>'+num(i)+'</b>'+c[0];b.onclick=()=>choose(i);$('#chapters').append(b)
+})
+$('#home').onclick=()=>choose(-1)
+$('#scenes').onclick=()=>page==='story'?showList():choose(ch,angle)
+$('#prev').onclick=()=>skip(-1);$('#next').onclick=()=>skip(1)
+$('.action').onclick=()=>ch<0?choose(0):key==='below'?cross():notes()
+$('#info').onclick=$('.callout').onclick=()=>ch<0?intro():notes()
+function showList(){
+ returnFocus=document.activeElement
+ if(!$('.tiles').children.length)chapters.forEach((c,i)=>{
+  let b=document.createElement('button')
+  b.innerHTML='<img src="'+url(c[6][0][0],true)+'" alt=""><span class="numbers">'+num(i)+'</span><strong>'+c[1]+'</strong>'
+  b.onclick=()=>choose(i);$('.tiles').append(b)
+ })
+ $('#list').hidden=false;$('main').inert=$('header').inert=true;$('#list .close').focus()
+}
+function hideList(){$('#list').hidden=true;$('main').inert=$('header').inert=false;returnFocus?.focus()}
+$('#indexLabel').onclick=showList;$('#list .close').onclick=hideList
+function read(s){
+ article.innerHTML=s
+ if(!drawer.open)drawer.showModal()
+ drawer.scrollTop=0;$('#drawer .close').focus()
+}
+const ext=(t,u)=>u?'<a rel="noopener noreferrer" target="_blank" href="'+asText(u)+'">'+asText(t)+'</a>':asText(t)
+const listRefs=a=>a.map(k=>{let [t,kind,loc,u]=ref[k];return '<li>'+ext(t,u)+'<small>'+asText(kind)+'　·　'+asText(loc)+'</small></li>'}).join('')
+const books='<button data-act="catalog">文献与图版 <b>↗</b></button><button data-act="credits">影像来源 <b>↗</b></button>'
+function intro(){read('<span class="gold mini">关于本展</span><h2>骊山之北</h2><p>从封土顶端的草木，到檐下的云纹瓦当，再到封土下的墓室尺度，七组图景从不同距离观察秦始皇陵陵园。</p><h3>如何阅读</h3><p>每章的“考古与复原”说明遗迹、文献和推测之间的距离。影片以公元前 210 年为回溯节点，各处建筑的共存年代仍待考。封土下的主墓室只展示物探估计尺度。</p><h3>山水与画意</h3><p>袁耀的《骊山避暑图》屏绘于清代，题材关乎唐代华清宫。后世绘画可以启发取景，但画中宫苑不能作为秦代建筑的依据。</p><ul>'+listRefs(['S','D1'])+'</ul><h3>作者与机构</h3><p class="small">徐跃家　严鑫　陈未　祝磊<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p>'+books)}
+function photoCredit(k){
+ if(k==='present')return '<p class="small">'+ext('The burial pyramid','https://www.flickr.com/photos/30557460@N05/48043207492/')+' · Scott Edmunds，2019 年 5 月 2 日，'+ext('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')+'，裁切。</p>'
+ if(!pics[k])return ''
+ const [t,u,a,l,v]=pics[k]
+ return '<p class="small">'+ext(t,u)+' · '+asText(a)+' · '+ext(l,v)+' · 裁切，影片另作调色。</p>'
+}
+function spacing(){
+ const lines=[[10,3.2,5.2,8],[16,2.9,3.1,3.2]]
+ const svg=lines.map(([first,a,b,r],i)=>{
+   const x=[28,28+a*32,28+(a+b)*32]
+   return '<g transform="translate(0 '+(38+83*i)+')"><path stroke="#b79965" stroke-width="1" d="M28 0H'+x[2]+'"/>'+x.map((t,j)=>'<circle cx="'+t+'" cy="0" r="'+r+'" fill="#cfae77"/><text x="'+t+'" y="25">ZD'+(first+j)+'</text>').join('')+[a,b].map((d,j)=>'<text fill="#efd7ab" x="'+(x[j]+d*16)+'" y="-12">'+d+' 米</text>').join('')+'</g>'
+ }).join('')
+ return '<h3>两段柱距　·　按同一比例绘制</h3><svg id="spacing" width="100%" viewBox="0 0 327 163" role="img" aria-label="大柱洞及小柱洞的相邻中心距，单位米" style="width:100%;height:auto;display:block;stroke:none;fill:#ebe1d0;background:#1d211c;font:13px var(--sans);border-radius:3px" text-anchor="middle" fill="#ebe1d0">'+svg+'</svg><p class="small">据《文物》2024 年第 6 期发掘简报。圆点表示柱洞，数字为相邻中心距。为便于比较，两段起点对齐，不表示朝向、排距或完整柱网。</p>'
+}
+const filmTimes={"present":0,"slope":8,"woods":18,"wide":26,"vista":26,"walk":63,"gate":38,"entry":38,"leaf":38,"road":47,"arcade":63,"step":47,"cloud":55,"eaves":55,"ridge":55,"frame":73,"pots":73,"clay":82,"bank":90,"lake":99,"path":109,"floor":118,"door":127,"sill":127,"below":136}
+function watchFromHere(){
+ drawer.close()
+ showMovie(filmTimes[key])
+ player.focus()
+}
+function jumpLink(){
+ return '<button data-act="watchFromHere">观看长卷片段 <b>'+displayTime(filmTimes[key])+'　▷</b></button>'
+}
+function notes(){
+ const c=chapters[ch],v=c[6][angle],t=texts[key]
+ let extra=''
+ if(ch===0)extra='<h3>封土究竟有多高</h3><p>1987 年的世界遗产评估用高 43 米、底边 350 米概述当时的封土。2005 年报告所列尺度不同。两个来源并未给出可直接对齐的量测基线。画面也无法据此确定秦代初筑时的高度。</p>'
+ if(ch===1)extra='<h3>从通道读院落</h3><p>孙伟刚以九条通道和南端主体空间来解释十进布局，提出朝寝建筑的理解。他也指出，把每个单元直接定名为寝殿或便殿过于简单。这里沿用空间关系，各单体暂不标定具体用途。</p>'
+ if(ch===2&&key==='step')extra=spacing()+'<h3>柱洞能告诉我们什么</h3><p>大、小柱洞直径分别约 0.5 米和 0.2 米。模型柱身下端直径取约 0.468 米和 0.192 米，只为展示柱列粗细。原木的尺寸、柱头做法和两排的相对位置仍待考。</p><h3>上下两层基槽</h3><p>上层长约 30 米、宽约 15 米。下层长 21.68 至 21.96 米、宽 9.75 米。简报还记载地面建筑偏离上层基槽中心。文中的四个边距从地面建筑量起，不能直接用作两层基槽之间的边距。模型仅借此示意偏置。</p><h3>斗栱与穿斗</h3><p>斗栱由斗、栱等构件组合，可承托屋檐。穿斗说的是木构架的组织方式，常见柱承檩、枋联柱。清代太和殿檐下有密集斗栱，黔东南苗族民居有穿斗实例。这些例子只帮助理解术语。东门间第四组的柱洞记录无法确定柱头如何承接屋架。画面省略斗栱，也不把木架定为穿斗式。省略只表示证据不足。</p>'
+ if(key==='below')extra='<h3>同一座墓，两组估计</h3><p>袁炳强等以重力异常拟合出约 50 × 40 × 10 米的可能墓室。刘士毅等对电阻率剖面的解释为约 80 × 50 × 15 米。两组数值分别按东西、南北、高度排列。两种推算指向同一对象，不能由此画成两间墓室。</p><h3>为什么模拟也得到相近的数值</h3><p>苏宁等将 80 × 50 × 15 米的空间放进缪子成像模拟，考察能否由模拟信号重建几何尺寸。图 3 中的宫墙、回填夯土与墓室都是计算模型的组成部分。它们不能充当发掘图。</p><h3>水银与江河</h3><p>《史记》写道“以水銀為百川江河大海，機相灌輸，上具天文，下具地理”。2020 年的激光雷达研究记录了封土附近大气汞浓度异常。仅凭这些观测，无法画出水银所在的位置、流向、棺椁或室内陈设。</p><button data-act="cross">旋转与剖切 <b>↗</b></button><p><a href="'+window.fileURL('地宫尺度.blend')+'" download="地宫尺度.blend">下载物探尺度模型 ↗</a></p>'
+ const cite=t.refs.map(id=>'<button data-evidence="'+id+'"><span>'+asText(window.sourceHeading(id))+'</span><b>'+id+' ↗</b></button>').join('')
+ if(['step','below','slope','cloud'].includes(key))extra='<h3>延伸阅读</h3><p>'+c[3]+'</p><p>'+c[4]+'</p>'+extra
+ read('<span class="gold mini">图景　'+num(ch)+'　/　'+c[0]+'</span><h2>'+(v[5]||t.title)+'</h2>'+photoCredit(key)+'<h3>文献与遗迹</h3><p>'+t.observe+'</p><h3>画面如何解读</h3><p>'+t.limit+'</p>'+jumpLink()+'<h3>原文与考释</h3>'+cite+extra+'<details><summary>本章参照</summary><ul>'+listRefs(c[5].split(' '))+'</ul></details>'+books)
+}
+function catalog(){window.showLibrary()}
+function credits(){
+ read('<span class="gold mini">影像与素材</span><h2>光影的出处</h2><h3>临潼实景</h3><p>'+ext('The burial pyramid','https://www.flickr.com/photos/30557460@N05/48043207492/')+'</p><p class="small">Scott Edmunds · 2019 年 5 月 2 日 · '+ext('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')+' · 裁切与调色。影片开头及封土图景的当代照片。</p><h3>陵园场景</h3><p class="small">陵园建筑与山水依考古记录和文献推想。古鱼池岸线、水位及植物分布尚未确定。</p><h3>材质与地形</h3><p class="small">地形参考公开高程数据，材质和部分植被取自 CC0 资源。网页三维展示使用 '+ext('Three.js',window.fileURL('图景/Three-LICENSE.txt'))+'。</p><hr><h3>作者与机构</h3><p class="small">徐跃家　严鑫　陈未　祝磊<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p><button data-act="catalog">文献与图版 <b>↗</b></button>')
+}
+
+article.onclick=e=>{const target=e.target.closest('[data-evidence]');if(target)return window.showLibrary(target.dataset.evidence);let a=e.target.closest('[data-act]');if(a)({catalog,intro,credits,cross,watchFromHere})[a.dataset.act]()}
+$('#library').onclick=()=>window.showLibrary()
+$('#aboutMap').onclick=()=>read('<span class="gold mini">读图说明</span><h2>山前的陵园</h2><p>南靠骊山，北向渭河。选择“俯视”后，画面上方为示意北。由内城南部的封土往北，可以看到隔墙和西北院落。点选地名可进入对应的高清图景。</p><h3>地形与尺度</h3><p>三维图用现代区域高程、推拟坡面和建筑体量表达相对位置。城垣据文献尺寸近似放样。为便于比较，图中沿用规整轴向，未校准各门址的实测方位角。“鱼池”可转至水岸推演图景，图中水位和岸线无法据现有资料精确定位。封土下的地宫尺度另见第七章。</p><h3>参照</h3><ul>'+listRefs(['12','23','24','37','38'])+'</ul><button data-act="catalog">文献与图版 <b>↗</b></button>')
+function below(canvas,az=.52,cut=0,magnification=1,film=false,last=false,gravity=false){
+ const g=canvas.getContext('2d'),W=canvas.width,H=canvas.height
+ const xs=W/1920,ys=H/1080
+ g.setTransform(xs,0,0,ys,0,0)
+ let glow=g.createRadialGradient(1150,466,40,1150,466,1060)
+ glow.addColorStop(0,'#443428');glow.addColorStop(.67,'#1f211f');glow.addColorStop(1,'#0d1314')
+ g.fillStyle=glow;g.fillRect(0,0,1920,1080)
+ const C=Math.cos(az),S=Math.sin(az),tilt=.32*Math.min(1,1.2/magnification),B=Math.sqrt(1-tilt*tilt),k=magnification*3.03
+ const x0=film?1150:1120,y0=film?510:486
+ function at(x,y,z){return [x0+k*(x*C-y*S),y0-k*((x*S+y*C)*tilt+(z+25*(1-1/magnification))*B)]}
+ function stroke(a,col,w=1,fill=null){
+  if(!a.length)return
+  g.beginPath();for(let p of a)g.lineTo(...p)
+  if(fill){g.fillStyle=fill;g.fill()}
+  if(col){g.strokeStyle=col;g.lineWidth=w;g.stroke()}
+ }
+ function ring(z){
+  let a=[],prev=[]
+  for(let j=0;j<=360;j++){
+   let t=j*Math.PI/180,s=Math.sin(t),c=Math.cos(t)
+   let q=(1-.778*z/55)*(1+.014*Math.sin(t*7+z*.044)+.0045*Math.sin(t*19+z*.18)+.0027*Math.sin(t*53+z*.05))*(s**6+c**6)**(-1/6)
+   let x=c*172.5*q,y=s*177.5*q
+   if(y*C+x*S>=cut){a.push(at(x,y,z))}else if(a.length){prev.push(a);a=[]}
+  }
+  if(a.length)prev.push(a)
+  if(prev.length>1&&prev[0][0][0]===prev.at(-1).at(-1)[0]){let p=prev.pop();prev[0]=p.concat(prev[0])}
+  for(let r of prev)stroke(r,z%5===0?'#ecbd86a8':'#ddb68860',z%5===0?1.08:.7)
+ }
+ for(let i=-200;i<=200;i+=10){
+  let c=i%50?'#e5d4ad12':'#e5d4ad26'
+  stroke([at(i,-200,0),at(i,200,0)],c,.74)
+  stroke([at(-200,i,0),at(200,i,0)],c,.74)
+ }
+ let project=(x,y,z)=>[at(-x,-y,z),at(x,-y,z),at(x,y,z),at(-x,y,z),at(-x,-y,z)]
+ for(let i=0;i<=110;i++)ring(i/2)
+ g.setLineDash([6,7]);stroke(project(85,72.5,0),'#eee8cdac',1.5);g.setLineDash([])
+ const low=gravity?project(25,20,-29):project(40,25,-34),high=gravity?project(25,20,-19):project(40,25,-19)
+ for(let i=0;i<4;i++){
+  let a=low[i],b=low[i+1],c=high[i+1],d=high[i]
+  stroke([a,b,c,d,a],'#eaca91bd',1.4,'#d4934226')
+  if(a[0]<b[0])for(let j=1;j<15;j++){let r=j/15;stroke([[a[0],a[1]*(1-r)+d[1]*r],[b[0],b[1]*(1-r)+c[1]*r]],'#ffc57c4f',.65)}
+ }
+ stroke(high,'#ffdeb1',1.6,'#facd8950')
+ stroke(low,'#ffdeb1',1.25)
+ function txt(str,x,y,size,c,align='left',face='Songti SC'){
+  g.textAlign=align;g.fillStyle=c;g.font=size+'px "'+face+'",serif';g.fillText(str,x,y)
+ }
+ const gold='#efc992',ivory='#f2ead8'
+ function note(pos,x,y,t,a){
+  let hand=x>pos[0]?1:-1
+  stroke([pos,[pos[0]+hand*54,y-7],[x-hand*10,y-7]],'#efdfc383',1)
+  g.fillStyle=gold;g.beginPath();g.arc(...pos,3.5,0,Math.PI*2);g.fill()
+  txt(t,x,y,24,ivory,a)
+ }
+ if(film){
+  let veil=g.createLinearGradient(0,0,788,0);veil.addColorStop(0,'#0e1416fc');veil.addColorStop(.5,'#131919d0');veil.addColorStop(1,'#13191900')
+  g.fillStyle=veil;g.fillRect(0,0,800,1080)
+
+  txt('骊 山   ／   物 探 与 考 古',119,165,22,gold)
+  txt('封土之下',115,286,67,ivory)
+  txt('电法反演的墓室估计尺度',122,357,27,ivory)
+  txt('约 80 × 50 × 15 米',120,424,40,gold)
+  txt('重力拟合的另一种估计',122,513,27,ivory)
+  txt('约 50 × 40 × 10 米',120,568,37,gold)
+  txt('主墓室尚未发掘，内部陈设未明。',122,652,25,ivory)
+  txt('据段清波、袁炳强等，2005 年    ·    金色为电法估计，虚线为开挖范围投影，位置为示意',121,970,22,'#c3bcae')
+  note([x0,y0+25*k*B-25*k*B*(1-1/magnification)],1514,820,'墓室估计范围','left')
+  if(last){g.globalAlpha=last;txt('“ 上具天文，下具地理。 ”',121,747,30,gold);txt('《史记》卷六',125,806,22,'#cac2b0');g.globalAlpha=1}
+ }else if(magnification<1.8){
+  note(low.reduce((a,b)=>a[1]>b[1]?a:b),1460,769,gravity?'墓室 · 重力拟合':'墓室 · 电法反演','left')
+  let q=project(85,72.5,0).reduce((a,b)=>a[0]>b[0]?a:b)
+  note(q,1590,625,'开挖范围投影','left')
+ }
+}
+
+const cutaway=$('#cutaway')
+let byGravity=false
+function method(gravity){
+ byGravity=gravity
+ $('#grav').setAttribute('aria-pressed',String(gravity))
+ $('#elec').setAttribute('aria-pressed',String(!gravity))
+ $('#boxLabel').textContent=gravity?'约 50 × 40 × 10 米':'约 80 × 50 × 15 米'
+ $('#origins').textContent=(gravity?'袁炳强等，2005 年。':'刘士毅等，2004 年，段清波，2005 年。')+'虚线为约 170 × 145 米的开挖范围投影。两种墓室估计对齐顶面，仅比较尺度。主墓室尚未发掘。'
+ paintCut()
+}
+$('#grav').onclick=()=>method(true)
+$('#elec').onclick=()=>method(false)
+function paintCut(){below($('#grotto'),Number($('#orbitAngle').value)*Math.PI/180,Number($('#slice').value),Number($('#zoomCut').value)/100,false,false,byGravity)}
+function cross(){if(drawer.open)drawer.close();cutaway.showModal();method(false)}
+let scheduled=false
+$('#adjust').oninput=()=>{if(!scheduled){scheduled=true;requestAnimationFrame(()=>{scheduled=false;paintCut()})}}
+$('#cutreset').onclick=()=>{for(let input of all('#adjust input'))input.value=input.defaultValue;method(false)}
+for(let d of [drawer,viewer,cutaway,$('#filmGrid')]){
+ d.querySelector('.close').onclick=()=>d.close()
+ d.addEventListener('click',e=>{if(e.target===d&&e.clientX<d.getBoundingClientRect().left)d.close()})
+}
+let loaded=false
+$('#fish').onclick=()=>window.openChapter(5,0)
+function flat(){
+ $('#orbit').hidden=true;$('#wait').hidden=true;$('#flat').src=window.fileURL('图景/平面.webp');$('#flat').hidden=false
+ $('.compass').hidden=true;all('[data-orbit]').forEach(el=>el.hidden=true)
+ $('#hint').textContent='当前显示陵园俯视图，北在上。启用 WebGL 2 后可环绕查看。'
+}
+$('#model').onclick=()=>{
+ pageTo('terrain')
+ if(loaded)return
+ loaded=true
+ const el=$('#orbit'),state=new MutationObserver(()=>{if(el.classList.contains('ready')){$('#wait').hidden=true;state.disconnect()}})
+ state.observe(el,{attributes:true,attributeFilter:['class']})
+ try{
+  let tmp=document.createElement('canvas').getContext('webgl2')
+  if(!tmp)return flat()
+  tmp.getExtension('WEBGL_lose_context')?.loseContext()
+  const s=document.createElement('script');s.src=window.fileURL('图景/陵园.js');s.onerror=flat
+  s.onload=()=>{if(!el.querySelector('canvas'))flat();else el.querySelector('canvas').addEventListener('webglcontextlost',flat)}
+  document.body.append(s)
+  setTimeout(()=>{if(!el.classList.contains('ready'))flat()},18000)
+ }catch(e){flat()}
+}
+const displayTime=t=>[Math.floor(t/60),Math.floor(t%60)].map(x=>String(x).padStart(2,'0')).join(':')+(t%1?String(t%1).slice(1):'')
+const cuts=[[0,"临潼现状与回溯"],[8,"骊山北麓"],[18,"封土草木"],[26,"内外城与院落"],[38,"外城东门"],[47,"两门之间"],[55,"云纹瓦当"],[63,"廊下柱列"],[73,"陵西室内"],[82,"陶器"],[90,"水岸"],[99,"古鱼池"],[109,"东墓道"],[118,"墓道地面"],[127,"外羡门"],[136,"物探尺度"],[142,"作者与机构"]]
+function buildChapters(){
+ const sections=[[0,'骊山与陵园'],[4,'从东门到陵西'],[10,'古鱼池'],[12,'墓道与地宫'],[16,'片尾']]
+ const groups=sections.map(([start,label],i)=>{
+  const g=document.createElement('optgroup')
+  g.label=label
+  g.append(...cuts.slice(start,sections[i+1]?.[0]).map(([t,n])=>new Option(displayTime(t)+'　'+n,t)))
+  return g
+ })
+ cues.replaceChildren(...groups)
+ $('#browseFilm span').textContent=cuts.length
+ $('#browseFilm').setAttribute('aria-label','查看全部 '+cuts.length+' 段分镜')
+}
+const cues=$('#cues')
+let reel=false
+$('#film').onclick=()=>showMovie()
+$('#longFilm').onclick=()=>showMovie()
+$('#longCut').onclick=()=>showMovie(0)
+function showMovie(at){
+ pageTo('screen')
+ const file=window.fileURL('assets/video/web.mp4')
+ $('#movieError a').href=file
+ player.onloadedmetadata=null
+ if(!reel||player.error){
+  reel=true
+  buildChapters()
+  player.poster=url('wide',true)
+  player.src=file
+ }
+ if(Number.isFinite(at)){
+  cues.value=String(at)
+  if(player.readyState>=1)player.currentTime=at
+  else player.onloadedmetadata=()=>{player.currentTime=at;player.onloadedmetadata=null}
+ }
+ $('#movieError').hidden=true;player.play().catch(e=>{if(e.name!=='AbortError'&&e.name!=='NotAllowedError')$('#movieError').hidden=false})
+}
+cues.onchange=()=>{showMovie(Number(cues.value));player.focus({preventScroll:true})}
+player.ontimeupdate=()=>{
+ if(!reel||document.activeElement===cues||player.seeking)return
+ let i=0
+ while(i+1<cuts.length&&cuts[i+1][0]<=player.currentTime)i++
+ if(cues.selectedIndex!==i)cues.selectedIndex=i
+}
+cues.onblur=player.ontimeupdate
+player.onplaying=()=>{$('#movieError').hidden=true}
+player.onerror=()=>{$('#movieError').hidden=false}
+const filmGrid=$('#filmGrid'),filmFrames=$('#filmFrames')
+let resumeGrid=false
+$('#browseFilm').onclick=()=>{
+ resumeGrid=!player.paused
+ player.pause()
+ const cols=6,rows=Math.ceil(cuts.length/cols)
+ $('#gridEdition').textContent='长卷　02:30'+'　·　'+cuts.length+' 段'
+ filmFrames.replaceChildren()
+ let i=0,current=null
+ Array.from(cues.children).forEach((group,index)=>{
+  const heading=document.createElement('h3'),strip=document.createElement('div')
+  heading.dataset.pos=String(index+1).padStart(2,'0')
+  heading.textContent=group.label;strip.className='reelStrip'
+  for(const option of group.children){
+   const [t,title]=cuts[i],item=document.createElement('button'),tile=document.createElement('i'),txt=document.createElement('b'),tc=document.createElement('small')
+   tile.style.backgroundImage='url("'+window.fileURL('图景/film.webp')+'")'
+   tile.style.backgroundSize=cols*100+'% '+rows*100+'%'
+   tile.style.backgroundPosition=(i%cols)*100/(cols-1)+'% '+Math.floor(i/cols)*100/(rows-1)+'%'
+   txt.textContent=title;tc.textContent=displayTime(t);txt.append(tc);item.append(tile,txt)
+   item.dataset.start=t;item.setAttribute('aria-label',title+'，'+displayTime(t))
+   if(t<=player.currentTime&&(!cuts[i+1]||player.currentTime<cuts[i+1][0])){item.setAttribute('aria-current','true');current=item}
+   item.onclick=()=>{resumeGrid=false;filmGrid.close();showMovie(t);player.focus({preventScroll:true})}
+   strip.append(item);i++
+  }
+  filmFrames.append(heading,strip)
+ })
+ filmGrid.showModal()
+ filmFrames.scrollTop=0
+ if(current){current.focus({preventScroll:true});if(current.getBoundingClientRect().bottom>innerHeight-10)current.scrollIntoView({block:'center'})}
+}
+filmGrid.onclose=()=>{if(resumeGrid&&page==='screen'&&!filmGrid.open)player.play().catch(()=>{});resumeGrid=false}
+let scale=1,dx=0,dy=0,pointers=new Map(),gap=0
+function paint(){
+ const f=Math.min(innerWidth/16,innerHeight/9),mx=Math.max(0,(16*f*scale-innerWidth)/2),my=Math.max(0,(9*f*scale-innerHeight)/2)
+ dx=Math.max(-mx,Math.min(mx,dx));dy=Math.max(-my,Math.min(my,dy))
+ lens.style.transform='translate('+dx+'px,'+dy+'px) scale('+scale+')';lens.style.cursor=scale>1?'grab':'zoom-in'
+ $('#viewer .row span').textContent=Math.round(scale*100)+'%'
+ $('#minus').disabled=scale<=1;$('#plus').disabled=scale>=6
+}
+function zoomTo(z,x=innerWidth/2,y=innerHeight/2){
+ let s=scale;scale=Math.max(1,Math.min(z,6))
+ dx=dx*scale/s+(x-innerWidth/2)*(1-scale/s);dy=dy*scale/s+(y-innerHeight/2)*(1-scale/s)
+ paint()
+}
+$('#expand').onclick=()=>{lens.src=url(key);lens.alt=still.alt;viewer.showModal();zoomTo(1)}
+$('#fit').onclick=()=>zoomTo(1);$('#plus').onclick=()=>zoomTo(scale*1.5);$('#minus').onclick=()=>zoomTo(scale/1.5)
+if(!document.documentElement.requestFullscreen)$('#full').hidden=true
+$('#full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{try{await document.documentElement.requestFullscreen()}catch{$('#full').hidden=true}}}
+document.onfullscreenchange=()=>{$('#full').textContent=document.fullscreenElement?'退出全屏':'全屏';paint()}
+viewer.onclose=()=>{pointers.clear();if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}
+lens.onwheel=e=>{e.preventDefault();zoomTo(scale*Math.exp(-e.deltaY*.0016),e.clientX,e.clientY)}
+lens.ondblclick=e=>zoomTo(scale>1?1:2.5,e.clientX,e.clientY)
+function distance(){let [a,b]=[...pointers.values()];return !b?0:Math.hypot(a[0]-b[0],a[1]-b[1])}
+lens.onpointerdown=e=>{lens.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY]);gap=distance()}
+lens.onpointermove=e=>{
+ let old=pointers.get(e.pointerId);if(!old)return
+ pointers.set(e.pointerId,[e.clientX,e.clientY])
+ if(pointers.size===1){dx+=e.clientX-old[0];dy+=e.clientY-old[1];paint()}
+ else if(gap){let d=distance();zoomTo(scale*d/gap);gap=d}
+}
+lens.onpointercancel=lens.onpointerup=e=>{pointers.delete(e.pointerId);gap=distance()}
+addEventListener('resize',paint)
+document.addEventListener('keydown',e=>{
+ if($('#filmGrid').open)return
+ if($('#cutaway').open)return
+ if($('#qinLibrary').open)return
+ if(drawer.open&&!viewer.open){if(e.key==='Escape'){e.preventDefault();drawer.close()}return}
+ if(viewer.open){if(e.key==='+'||e.key==='=')zoomTo(scale*1.5);if(e.key==='-')zoomTo(scale/1.5);return}
+ if(!$('#list').hidden){if(e.key==='Escape')hideList();return}
+ if(e.key==='Escape'&&!document.fullscreenElement){if(page!=='story')choose(ch,angle);else choose(-1);return}
+ if(page==='story'){
+  if(e.key==='ArrowRight')skip(1);if(e.key==='ArrowLeft')skip(-1)
+  if(ch>=0&&['ArrowUp','ArrowDown'].includes(e.key)){let len=chapters[ch][6].length;choose(ch,(angle+len+(e.key==='ArrowDown'?1:-1))%len)}
+ }
+})
+choose(-1)
+;(()=>{
+'use strict'
+const rows=[{"id":"S01","title":"陵区山前地带与调查范围","author":"段清波","year":"2005","locator":"第80页，第一节“项目背景及目标”","url":"https://doi.org/10.16152/j.cnki.xdxbsk.2005.01.014","quote":"已知陵园文物遗址分布区东起戏水河，西至临潼城区，南到骊山，北达新丰塬下，总面积超过60平方公里。","note":"文物遗址分布区涵盖城垣外的考古遗存。图中陵园边界须另据两重城垣定位。","page":"S01.webp","caption":"区域与园区边界","quote_type":"原文节录","source_title":"秦始皇帝陵的物探考古调查——“863”计划秦始皇陵物探考古进展情况的报告","publication":"《西北大学学报（哲学社会科学版）》第35卷第1期，2005年"},{"id":"S02","title":"内城、外城与各门","author":"秦始皇帝陵博物院","year":"2024","locator":"《文物》2024年第6期，第31页","url":"https://doi.org/10.13619/j.cnki.cn11-1532/k.2024.06.005","quote":"由城垣围合而成的内城和外城组成，每边城垣均有城门。","note":"双重城垣的每一边均设有城门。外城东门的门道数量另见邵文斌对发掘结果的说明（S26）。","page":"S02.webp","caption":"双重城垣","quote_type":"原文节录","source_title":"秦始皇帝陵园内外城东门之间附属建筑遗址2022年发掘简报","publication":"《文物》2024年第6期，第31–40页"},{"id":"S03","title":"第四组建筑的两层基槽","author":"秦始皇帝陵博物院","year":"2024","locator":"《文物》2024年第6期，第35页，第四组建筑","url":"https://doi.org/10.13619/j.cnki.cn11-1532/k.2024.06.005","quote":"上层的大基槽长约30、宽约15、深0.9~1.1米","note":"下层小基槽长21.68至21.96米、宽9.75米。发掘者认为小基槽承载地面建筑主体。复原檐口位置还需柱网和出檐证据。","page":"S03.webp","caption":"基槽层次","quote_type":"原文节录","source_title":"秦始皇帝陵园内外城东门之间附属建筑遗址2022年发掘简报","publication":"《文物》2024年第6期，第31–40页"},{"id":"S04","title":"内外城门之间的道路","author":"秦始皇帝陵博物院","year":"2024","locator":"《文物》2024年第6期，第31页，回顾1999年勘探","url":"https://doi.org/10.13619/j.cnki.cn11-1532/k.2024.06.005","quote":"发现4处夯土建筑基址和1条道路","note":"简报在开篇回顾早年的勘探发现。2022年发掘聚焦道路南侧的附属建筑，宜另看各组遗迹。","page":"S04.webp","caption":"门间道路","quote_type":"原文节录","source_title":"秦始皇帝陵园内外城东门之间附属建筑遗址2022年发掘简报","publication":"《文物》2024年第6期，第31–40页"},{"id":"S05","title":"不同柱洞组的间距","author":"秦始皇帝陵博物院","year":"2024","locator":"《文物》2024年第6期，第35页，第四组柱洞","url":"https://doi.org/10.13619/j.cnki.cn11-1532/k.2024.06.005","quote":"ZD10和ZD11中心间距3.2米，ZD11和ZD12中心间距5.2米。","note":"小柱洞ZD16至ZD17间距2.9米，ZD17至ZD18间距3.1米。两系列分属不同位置，不能串成连续四开间。","page":"S05.webp","caption":"柱洞间距","quote_type":"原文节录","source_title":"秦始皇帝陵园内外城东门之间附属建筑遗址2022年发掘简报","publication":"《文物》2024年第6期，第31–40页"},{"id":"S06","title":"通道的鱼脊形踩踏面","author":"秦始皇帝陵博物院","year":"2024","locator":"《文物》2024年第6期，第32页","url":"https://doi.org/10.13619/j.cnki.cn11-1532/k.2024.06.005","quote":"踩踏面为秦代东西向通道的地面，中间高两侧低，呈鱼脊状。","note":"所述地面属于东门间第一组建筑。鱼脊形只说明横向高差，原文没有给出可直接采用的坡度。","page":"S06.webp","caption":"道路剖面","quote_type":"原文节录","source_title":"秦始皇帝陵园内外城东门之间附属建筑遗址2022年发掘简报","publication":"《文物》2024年第6期，第31–40页"},{"id":"S07","title":"秦代云纹瓦当","author":"秦始皇帝陵博物院","year":"馆藏页面未标年","locator":"馆藏“秦云纹瓦当”，器物说明","url":"https://www.bmy.com.cn/impor_collections/430.html","quote":"秦代云纹瓦当变化繁多，风格秀丽","note":"参看馆藏图中云纹的转折、分区及边缘损耗。该条目没有把展品定位到外城东门或特定房屋。","page":"S07.webp","caption":"檐口构件","quote_type":"馆藏说明节录","source_title":"秦云纹瓦当","publication":"秦始皇帝陵博物院馆藏条目，页面未标出版年"},{"id":"S08","title":"陵园北部西侧建筑群的通道与庭院","author":"孙伟刚","year":"2012","locator":"《考古》2012年第6期，第69页，英文摘要","url":"https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPqgaHMh3TcZwvOO-V1ooCemiZE8rXIo-8UnFkkTKOeo18i-rV9526tkihcKxcD01qbrJqaVUleJFXOngA8U-w6JYO9uRXH1apugQ0QCqvaIs39RtwGd4X1W6w-VTA0LAne9NSs0w8nb2tpxAyLyNRfXAkQGU5_peuoUEewwzKXcw==","quote":"divided longitudinally into 10 courtyards by 9 passageways.","note":"作者将这处建筑群描述为九条通道分隔的十进院落。各院形态和功能有待分别考察。平面尺度见S29。","page":"S08.webp","caption":"十进院落研究","quote_type":"英文摘要节录","source_title":"秦始皇帝陵北部西侧建筑遗址的性质及相关问题","publication":"《考古》2012年第6期"},{"id":"S09","title":"“宫观”与已发现建筑遗址","author":"孙伟刚","year":"2012","locator":"《考古》2012年第6期，第69页，正文首段","url":"https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPqgaHMh3TcZwvOO-V1ooCemiZE8rXIo-8UnFkkTKOeo18i-rV9526tkihcKxcD01qbrJqaVUleJFXOngA8U-w6JYO9uRXH1apugQ0QCqvaIs39RtwGd4X1W6w-VTA0LAne9NSs0w8nb2tpxAyLyNRfXAkQGU5_peuoUEewwzKXcw==","quote":"但其具体所指及内容迄今为止尚无明确的认识和学术界认可的研究结论。","note":"“宫观”的所指及建筑功能属于学术讨论。院落可以表现空间关系，具体寝殿位置和室内布置仍未定。","page":"S09.webp","caption":"建筑性质待考","quote_type":"原文节录","source_title":"秦始皇帝陵北部西侧建筑遗址的性质及相关问题","publication":"《考古》2012年第6期"},{"id":"S10","title":"陵西“丽山飤官”遗址器物图版","author":"秦始皇陵考古队","year":"1987","locator":"《文博》1987年第6期，图十四","url":"https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPuKLlkLRGHW8Tjvz3s_DLJrl_LtUg9iLzPaLk9XXRiLKMyi6FYSc8GZ_3LMYcyv1sgquBP-nUFFUwJHNLqplGdU53YW-vKkKhklNOPuBIeRu1yTlaQuxlldp3m2xmK4MhvfOcsz77eaCHT5tWG3QQGbRu3pNPSe2f9-AYHDOE18Q==","quote":"图十四","note":"转录留有图号与器类题注。原刊图版待核，暂不判断具体造型和成组关系。S30另列两条器类题注。","page":"S10.webp","caption":"遗址出土器物待核","quote_type":"图版待核","source_title":"秦始皇陵西侧“丽山飤官”建筑遗址清理简报","publication":"《文博》1987年第6期。按《文物》2024年第6期第40页注[3]署秦始皇陵考古队，数据库另录王玉清。"},{"id":"S11","title":"《水经注》所记陵北水流","author":"郦道元","year":"北魏","locator":"《水经注》卷十九，渭水右逕新豐縣故城北段","url":"https://zh.wikisource.org/wiki/水經注/19","quote":"在秦皇陵東北五里，周圍四里，池水西北流，逕始皇冢北。","note":"两种电子文本均记鱼池在陵东北、池水西北流。文献距秦代已有数百年，里数、岸线与水位不能直接转成秦代测绘坐标。","page":"S11.webp","caption":"鱼池方位","quote_type":"古籍原文节录","source_title":"《水经注》卷十九","publication":"北魏郦道元撰，据维基文库本，与国学梦卷十九对读"},{"id":"S12","title":"鱼池作为蓄水工程的解释","author":"朱思红","year":"2007","locator":"《考古与文物》2007年第6期，第69页“鱼池”","url":"https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoOangXA23-D7svXLqxxOuOfYE-Tl7sy6wpIVAuNzMCcQm7e_RAPwW-_Dvw5ovwLFyIEghV_vJZxXWliAq-UOa8n-vNcc7Mxv4E2z6ruuX3U57perp_FmNqFKums1Mk1SLf4W5s5lNzyHur7ZnogWCH943hHp_a0kfRPBmiGljp6jw==","quote":"鱼池实际上是一个人工湖（蓄水池）。","note":"朱思红从径流汇集讨论鱼池的蓄水作用。段清波另提出修陵前已有水体、后来可能扩大。两种解释均难以确定岸线。","page":"S12.webp","caption":"水工程解释","quote_type":"原文节录","source_title":"秦始皇陵园水工程新认识","publication":"《考古与文物》2007年第6期。参看段清波《秦始皇帝陵园相关问题研究》，西北大学，2007年，鱼池段。"},{"id":"S13","title":"馆藏秦五角排水管道","author":"秦始皇帝陵博物院","year":"馆藏页面未标年","locator":"馆藏“秦五角排水管道”，器物说明","url":"https://www.bmy.com.cn/impor_collections/428.html","quote":"截面近似五边形，平底，厚壁，五个面均饰以粗绳纹，内表素面。","note":"馆藏文字说明了管道内外表面的差别。其埋设位置、坡降与接续方式需要原位资料。","page":"S13.webp","caption":"排水构件","quote_type":"馆藏说明节录","source_title":"秦五角排水管道","publication":"秦始皇帝陵博物院馆藏条目，页面未标出版年"},{"id":"S14","title":"封土植被的《史记》记载","author":"司马迁","year":"西汉","locator":"《史记》卷六《秦始皇本纪》，下葬记载","url":"https://www.quanxue.cn/ls_zhengshi/shiji/shiji06.html","quote":"樹草木以象山。","note":"“樹”在句中作动词，记述种植草木的行为。树种、植株密度及分布没有随文记载。","page":"S14.webp","caption":"封土文献","quote_type":"古籍原文节录","source_title":"《史记》卷六《秦始皇本纪》","publication":"司马迁撰，据劝学网《史记》卷六，繁体电子文本"},{"id":"S15","title":"后世文献中的封土山林说","author":"班固","year":"东汉","locator":"《汉书》卷五十一《贾邹枚路传》，贾山《至言》","url":"https://www.quanxue.cn/ls_zhengshi/hanshu/hanshu62.html","quote":"中成观游，上成山林","note":"贾山借秦代厚葬劝谏汉文帝。山林的叙述可与《史记》对读，未提供秦陵植物鉴定或栽植尺度。","page":"S15.webp","caption":"封土与山林","quote_type":"原文节录","source_title":"《汉书》卷五十一《贾邹枚路传》","publication":"班固撰，据劝学网《汉书》卷五十一，简体电子文本"},{"id":"S16","title":"遗产评估中的封土尺寸","author":"ICOMOS","year":"1987","locator":"World Heritage Advisory Body Evaluation，英文第1页","url":"https://whc.unesco.org/archive/advisory_body_evaluation/441.pdf","quote":"a wooded knoll resembling a truncated pyramid on a 350m square base.","note":"评估者将封土比作底边350米的覆斗状林丘。这是评估时期的概括描述。另见S17的调查记录、S18的模拟参数。","page":"S16.webp","caption":"封土测量之一","quote_type":"原文节录","source_title":"Qin Shi Huang Mausoleum, World Heritage Advisory Body Evaluation","publication":"ICOMOS, 1987, evaluation no. 441"},{"id":"S17","title":"封土外形调查数据","author":"段清波","year":"2005","locator":"《秦始皇帝陵的物探考古调查》，第80页","url":"https://doi.org/10.16152/j.cnki.xdxbsk.2005.01.014","quote":"封土呈覆斗形，现南北长355米，东西宽345米，高55米。","note":"“现”指报告所述调查时的形态。与其他时期的测量及模拟参数分列，不能取平均值作为秦代竣工高度。","page":"S17.webp","caption":"封土测量之二","quote_type":"原文节录","source_title":"秦始皇帝陵的物探考古调查——“863”计划秦始皇陵物探考古进展情况的报告","publication":"《西北大学学报（哲学社会科学版）》第35卷第1期，2005年"},{"id":"S18","title":"宇宙射线缪子吸收成像模型","author":"苏宁、刘圆圆、王力、程建平","year":"2022","locator":"《物理学报》第71卷第6期，064201，图3（a2）","url":"https://doi.org/10.7498/aps.71.20211582","quote":"39 m","note":"图3（a2）标出封土高度39米。这一数值用于成像模拟。图中墓室也属模型设定。","page":"S18.webp","caption":"物探模型参数","quote_type":"图示参数转录","source_title":"秦始皇陵地宫宇宙射线缪子吸收成像模拟研究","publication":"《物理学报》第71卷第6期，064201（2022）"},{"id":"S19","title":"高精度重力测量的墓室推测","author":"袁炳强、杨明生、刘士毅、段清波、苑守成、何贤明、徐国忠、于国明","year":"2005","locator":"《地球科学》2005年第4期，第498页，摘要","url":"https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoN1RhMjboOd3QgsWkoMBWOERI7qqt8_u5tz-jb8yVb2jhSAAvVjNAgZDiMT_VS8Vv52baG9xGmXKUrkK1NnpK_TY-lEQ2rJYxOoG39hTGUswvKBa-XPiGRwc3vBVhQCZShN985qbWpjujdwgYUaZUJp9ieR3ee9x5krRRITxKUa8Q==","quote":"推测了秦始皇帝陵地宫可能存在墓室，墓室东西长约50m，南北宽约40m，埋深约43m，高约10m","note":"作者由重力异常定量拟合推测墓室尺度。约170米×145米另指开挖范围。两组数值对应不同对象。","page":"S19.webp","caption":"物探估计之一","quote_type":"原文节录","source_title":"高精度重力测量探测秦始皇帝陵地宫","publication":"《地球科学—中国地质大学学报》第30卷第4期，2005年7月"},{"id":"S20","title":"综合物探中的墓室反演","author":"刘士毅、袁炳强、吕国印、段清波、苑守成","year":"2004","locator":"《工程地球物理学报》第1卷第3期，图5c及第218页","url":"https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoN_7fCkvglwtyhzkgMjVcjnzSeCmh5crupGp6OBdJ9ZWQC8DlqSg2jiBIjMj11yYLHvZocA-g35lpRk0DLP8BwK9kPgbxBLqhtqq66-smuRzkOl1qTN6jWVOqOSo5R0E5Yq3oUY0a0tuEdfMvqJu0gTyewvAa9PyeO0DzztmjptEw==","quote":"墓室南北宽约50m，东西长约80m，高约15m","note":"电阻率测深解释给出的墓室尺度大于S19中的重力拟合结果。两者可按同一比例比较，不能套合成内外两室。","page":"S20.webp","caption":"物探估计之二","quote_type":"反演结果节录","source_title":"综合地球物理方法在探测秦始皇帝陵地宫中的应用","publication":"《工程地球物理学报》第1卷第3期，第213–219页（2004）"},{"id":"S21","title":"封土上空的大气汞观测","author":"Guangyu Zhao 等","year":"2020","locator":"Scientific Reports 第10卷，10414，第1页，摘要","url":"https://doi.org/10.1038/s41598-020-67305-x","quote":"measurements of the atmospheric contents of atomic mercury above the tomb mound","note":"研究者测量封土上方空气中的原子汞。观测结果不能确定地下液态汞的分布，古籍叙述见S34。","page":"S21.webp","caption":"汞观测边界","quote_type":"原文节录","source_title":"Mercury as a Geophysical Tracer Gas—Emissions from the Emperor Qin Tomb in Xi’an Studied by Laser Radar","publication":"Scientific Reports 10, 10414 (2020)"},{"id":"S22","title":"《汉三辅图》中的骊山与新丰","author":"李好文编，毕沅校刊","year":"1784","locator":"《长安志图》卷上，清刊本《漢三輔圖》对开","url":"https://www.shuge.org/view/changan_zhi/","quote":"驪山　新豐　渭水","note":"左叶有驪山、新豐，右叶见渭水。此图追述汉代地理，适合核对历史地名，不能按图量取秦陵城垣坐标。","page":"S22.webp","caption":"舆图对读","quote_type":"舆图地名选录","source_title":"《长安志图》卷上《漢三輔圖》","publication":"乾隆四十九年毕沅校刊本，哈佛大学图书馆藏。书影据书格《长安志》藏本介绍。"},{"id":"S23","title":"清代画作的山林层次参照","author":"袁耀","year":"清代","locator":"故宫博物院藏品著录，文物号新00017031","url":"https://www.dpm.org.cn/collection/paint/228702.html","quote":"《骊山避暑图》屏，清，袁耀绘，绢本，设色","note":"清代画家借唐代故事描写骊山。画中远山、树丛和建筑的层次可供构图比较，建筑形制与园林布局不宜移用于秦陵。","page":"S23.webp","caption":"晚期绘画参照","quote_type":"馆藏说明节录","source_title":"袁耀骊山避暑图屏","publication":"清代绘画，故宫博物院藏品著录"},{"id":"S24","title":"中羡与外羡门","author":"司马迁","year":"西汉","locator":"《史记》卷六《秦始皇本纪》，下葬记载","url":"https://www.quanxue.cn/ls_zhengshi/shiji/shiji06.html","quote":"閉中羨，下外羨門","note":"“閉”与“下”描述先后动作。传文未说明门的结构、材质或机械装置，无法据此确定门扇如何启闭。","page":"S24.webp","caption":"墓门文献","quote_type":"古籍原文节录","source_title":"《史记》卷六《秦始皇本纪》","publication":"司马迁撰，据劝学网《史记》卷六，繁体电子文本"},{"id":"S25","title":"秦代绳纹板瓦","author":"秦始皇帝陵博物院","year":"馆藏页面未标年","locator":"馆藏“秦绳纹板瓦”，器物说明","url":"https://www.bmy.com.cn/impor_collections/429.html","quote":"先将板瓦凹面向上逐行叠压密排，然后将筒瓦扣合在板瓦的行缝上。","note":"馆藏页将此件出土地点记作陵园北侧鱼池遗址。铺瓦次序可作工艺参照，东门屋顶坡度和檐口尺寸仍需另证。","page":"S25.webp","caption":"板瓦形制","quote_type":"馆藏说明节录","source_title":"秦绳纹板瓦","publication":"秦始皇帝陵博物院馆藏条目，页面未标出版年"},{"id":"S26","title":"外城东门的一门一道","author":"新华社","year":"2022","locator":"2022年1月26日，邵文斌介绍2021年发掘结果","url":"https://www.news.cn/local/2022-01/26/c_1128300885.htm","quote":"外城东门属于夯土台基式建筑，为一门一道的城门结构，门道经过抹泥整平，残存有彩绘。","note":"门道数量与抹泥地表有发掘报道支持。报道中的77米与22.4米是早期勘探的门址平面尺度，不能用作门洞尺寸。","page":"S26.webp","caption":"外城东门","quote_type":"考古报道节录","source_title":"考古发掘厘清秦始皇帝陵园外城东门遗址营建与毁坏过程","publication":"新华社，2022年1月26日，新华网刊载"},{"id":"S27","title":"第一组通道的踩踏面","author":"秦始皇帝陵博物院","year":"2024","locator":"《文物》2024年第6期，第32页，第一组建筑","url":"https://doi.org/10.13619/j.cnki.cn11-1532/k.2024.06.005","quote":"踩踏面宽5.1、厚0.05~0.25米","note":"这是东门之间道路南侧第一组建筑的局部解剖记录。宽5.1米仅适用于这一处踩踏面。主路、城门及地下墓道的宽度另考。","page":"S27.webp","caption":"通道尺度","quote_type":"跨行接读","source_title":"秦始皇帝陵园内外城东门之间附属建筑遗址2022年发掘简报","publication":"《文物》2024年第6期，第31–40页"},{"id":"S28","title":"第二组建筑的彩绘墙皮","author":"秦始皇帝陵博物院","year":"2024","locator":"《文物》2024年第6期，第32页，第二组建筑","url":"https://doi.org/10.13619/j.cnki.cn11-1532/k.2024.06.005","quote":"两侧有草拌泥墙皮，墙皮上有粉色彩绘","note":"第二组建筑可考虑草拌泥墙面。彩绘的面积、图案与原始色泽尚待核对，不能据此把其他建筑普遍涂粉色。","page":"S28.webp","caption":"彩绘墙皮","quote_type":"原文节录","source_title":"秦始皇帝陵园内外城东门之间附属建筑遗址2022年发掘简报","publication":"《文物》2024年第6期，第31–40页"},{"id":"S29","title":"西北建筑群的尺度","author":"孙伟刚","year":"2012","locator":"《考古》2012年第6期，第69页，正文首段","url":"https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPqgaHMh3TcZwvOO-V1ooCemiZE8rXIo-8UnFkkTKOeo18i-rV9526tkihcKxcD01qbrJqaVUleJFXOngA8U-w6JYO9uRXH1apugQ0QCqvaIs39RtwGd4X1W6w-VTA0LAne9NSs0w8nb2tpxAyLyNRfXAkQGU5_peuoUEewwzKXcw==","quote":"由九条通道分割的东西对称的十进式建筑群，南北长610、东西宽250米","note":"作者据勘探介绍内城西北部建筑群。九条通道说明空间分隔，各院仍可能有不同的尺度与构造，不能均分为十个相同院落。","page":"S29.webp","caption":"庭院格局","quote_type":"原文节录","source_title":"秦始皇帝陵北部西侧建筑遗址的性质及相关问题","publication":"《考古》2012年第6期"},{"id":"S30","title":"陵西遗址的陶盆与陶壶","author":"秦始皇陵考古队","year":"1987","locator":"《文博》1987年第6期，图十四题注，两处摘录","url":"https://kns.cnki.net/kcms2/article/abstract?v=UvyXjb1MNoPuKLlkLRGHW8Tjvz3s_DLJrl_LtUg9iLzPaLk9XXRiLKMyi6FYSc8GZ_3LMYcyv1sgquBP-nUFFUwJHNLqplGdU53YW-vKkKhklNOPuBIeRu1yTlaQuxlldp3m2xmK4MhvfOcsz77eaCHT5tWG3QQGbRu3pNPSe2f9-AYHDOE18Q==","quote":"出土的陶盆　／　出土的陶壶","note":"仅按图注列出两种器类。图版待核，室内器形、数量、陈放位置及组合均为设想。原图索引见S10。","page":"S30.webp","caption":"器类题注","quote_type":"题注文字选录","source_title":"秦始皇陵西侧“丽山飤官”建筑遗址清理简报","publication":"《文博》1987年第6期。按《文物》2024年第6期第40页注[3]署秦始皇陵考古队，数据库另录王玉清。"},{"id":"S31","title":"古鱼池南岸的考古定位","author":"陕西省考古研究所等","year":"2005","locator":"《文物》2005年第6期，第34页“水文环境与陪葬坑”","url":"https://doi.org/10.13619/j.cnki.cn11-1532/k.2005.06.002","quote":"K0007陪葬坑位于古鱼池的南岸。","note":"简报提供遗址与古鱼池南岸的相对位置。地表复原仍缺完整岸线、历史水位以及植物种类和分布的直接证据。","page":"S31.webp","caption":"古岸线","quote_type":"原文节录","source_title":"秦始皇陵园K0007陪葬坑发掘简报","publication":"《文物》2005年第6期"},{"id":"S32","title":"封土内的台阶式夯土台","author":"段清波","year":"2005","locator":"第83页，考古验证部分第2项","url":"https://doi.org/10.16152/j.cnki.xdxbsk.2005.01.014","quote":"验证了封土堆下台阶式墙状夯土台的存在","note":"报告讨论封土内部结构。地下夯土台的台阶不能直接照搬为外露阶梯，山顶也不能据此确定有楼阁。","page":"S32.webp","caption":"夯土结构","quote_type":"小节标题","source_title":"秦始皇帝陵的物探考古调查——“863”计划秦始皇陵物探考古进展情况的报告","publication":"《西北大学学报（哲学社会科学版）》第35卷第1期，2005年"},{"id":"S33","title":"东墓道的延伸方向与坡降","author":"段清波","year":"2005","locator":"第85页，第8项“验证了秦陵墓道”","url":"https://doi.org/10.16152/j.cnki.xdxbsk.2005.01.014","quote":"东墓道的南北宽度、向墓室延伸的坡降程度与物探结果相近。","note":"报告比较勘探与物探结果，可据此示意由东向墓室斜降。具体角度、地面铺设、墙体、门槛、滑槽和照明均保留为推演。","page":"S33.webp","caption":"墓道坡降","quote_type":"分栏接读","source_title":"秦始皇帝陵的物探考古调查——“863”计划秦始皇陵物探考古进展情况的报告","publication":"《西北大学学报（哲学社会科学版）》第35卷第1期，2005年"},{"id":"S34","title":"《史记》所记水银百川","author":"司马迁","year":"西汉","locator":"《史记》卷六《秦始皇本纪》，葬事段","url":"https://www.quanxue.cn/ls_zhengshi/shiji/shiji06.html","quote":"以水銀為百川江河大海，機相灌輸，上具天文，下具地理。","note":"司马迁记述了以水银象征江河的设想。地表大气汞研究见S21。两者都无法给出地下河道的确切位置或形状。","page":"S34.webp","caption":"地宫传文","quote_type":"古籍原文节录","source_title":"《史记》卷六《秦始皇本纪》","publication":"司马迁撰，据劝学网《史记》卷六，繁体电子文本"},{"id":"S35","title":"封土北侧的当代摄影","author":"Scott Edmunds","year":"2019","locator":"2019年5月2日，Flickr 影像编号48043207492","url":"https://www.flickr.com/photos/30557460@N05/48043207492/","quote":"The burial pyramid","note":"照片记录2019年园区景观。远处林冠遮挡封土，近处草坪与纪念碑均属现代景观。图版按比例缩小，影像与网页有裁切及调色。","page":"S35.webp","caption":"封土摄影","quote_type":"摄影题名","source_title":"The burial pyramid","publication":"Scott Edmunds 摄，2019年5月2日。Flickr，CC BY 2.0。https://creativecommons.org/licenses/by/2.0/"}]
+const G=[
+ ['山川舆地','古图与今影','《汉三辅图》里的骊山、新丰与渭水，到了今天该怎样辨认？沿地名读图，再看考古调查所划的遗址分布区。',[22,35,1,23]],
+ ['城垣门道','从东门入陵','门址占地多宽，人行的门道就有多宽吗？从东门走到两城之间，分辨门址、道路和附属建筑里的通道。',[26,6,2,4,27]],
+ ['柱网瓦作','从基槽望向檐口','地下的柱洞记录了承重位置，脱落的墙皮还留有颜色。从遗迹到屋檐，每一步都有需要另证的细节。',[5,28,3,7,25]],
+ ['庭院居室','通道与院落','九条通道怎样分隔院落？对读建筑群的平面和陵西出土器类，分辨院落尺度、建筑用途与室内陈设各自的依据。',[8,29,9,10,30]],
+ ['鱼池水工','沿古水寻岸','从《水经注》里找水流方向，再从遗址与南岸的相对位置考察鱼池。岸边的草木和水位仍有待查明。',[11,31,12,13]],
+ ['封土山林','山丘的形与色','古书写草木，调查报告量封土。把不同年代的记录分开看，便能分辨今天的丘形与秦代初筑时的设想。',[14,17,15,16,32]],
+ ['羡道地宫','门下与土中','先读东墓道的坡降，再看《史记》如何写中羡与外羡门。重力、电阻率和大气汞观测各自能告诉我们什么？',[33,24,19,20,18,21,34]]
+]
+const d=document.getElementById('qinLibrary'),q=s=>d.querySelector(s),m=q('.qm'),b=q('.qb'),z=q('.qzoom'),pad=i=>('0'+i).slice(-2),row=n=>rows.find(r=>r.id==='S'+pad(n))
+const esc=x=>String(x||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')
+const button=(k,t,c='')=>`<button type="button" data-q="${k}" class="${c}">${t}</button>`
+const image=r=>`<img src="${esc(window.fileURL('assets/pages/'+r.page))}" width="1120" height="736" alt="${esc(r.title)} · 图版">`
+const entry=n=>{const r=row(n);return button('r'+n,`<span class="qnum">${r.id}</span><strong>${esc(r.title)}</strong><span class="qsmall qwho">${esc(r.author)}　${esc(r.year)}</span><i>↗</i>`,'qline')}
+let gi=-1,id=0,term='',all=false,origin=false,lastFocus
+function show(content,foot){
+ m.innerHTML='<div class="qw">'+content+'</div>';b.innerHTML=foot
+ m.scrollTop=0;m.focus({preventScroll:true})
+}
+function credits(){return '<div class="qby"><div><b>作者</b><span>徐跃家　严鑫　陈未　祝磊</span></div><div><b>机构</b><span>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）</span></div></div>'}
+function home(){
+ gi=-1;id=0;all=false;origin=false;term=''
+ show(`<div><div class="qtag">秦始皇陵　／　史料库</div><h2>文献与图版</h2><p class="qp">从骊山北麓到封土之下，循七个主题，读古籍、发掘简报与物探记录。</p><div class="qnote">${button('all','全部条目与检索　↗')}</div></div><div class="qbook">${G.map(([title,sub,_,ns],i)=>button('g'+i,`<span class="qnum">${pad(i+1)}</span><strong>${title}</strong><span class="qsmall">${ns.length} 则</span><i>↗</i>`,'qline')).join('')}${credits()}</div>`,button('close','←　返回陵园')+'<span>七部　·　35 则</span>'+button('g0','开卷　→'))
+}
+function search(){
+ all=true;gi=-1;id=0;origin=true
+ show(`<div><div class="qtag">史料库　／　总目</div><h2>全部条目</h2><input class="qsearch" type="search" placeholder="搜题名、作者、原文或编号" aria-label="检索史料" value="${esc(term)}"><div class="qcap qsmall" aria-live="polite"></div></div><div class="qmatches"></div>`,button('home','←　史料目录')+'<span>35 则</span>'+button('close','返回陵园　→'))
+ const input=q('input')
+ input.oninput=()=>{term=input.value;const selected=rows.filter(r=>[r.id,r.title,r.author,r.source_title,r.publication,r.locator,r.quote,r.note].join(' ').toLowerCase().includes(term.toLowerCase().trim()));q('.qmatches').innerHTML=selected.map(r=>entry(+r.id.slice(1))).join('');q('.qcap').textContent=selected.length?'共 '+selected.length+' 则':'未找到相关条目，可换用其他关键词。'}
+ input.oninput();input.focus({preventScroll:true})
+}
+function group(i){
+ gi=(i+G.length)%G.length;id=0;origin=false;all=false
+ const [title,sub,lead,ns]=G[gi]
+ show(`<div><div class="qtag">第${'一二三四五六七'[gi]}部　／　${title}</div><h2>${sub}</h2><p class="qp">${lead}</p><div class="qpair">${ns.slice(0,2).map(n=>{const r=row(n);return button('r'+n, image(r)+`<strong>${esc(r.caption)}　↗</strong>`)}).join('')}</div></div><div><div class="qtag">本部条目　／　${ns.length} 则</div>${ns.map(entry).join('')}<div class="qnote qsmall">图版据所列材料编排，原文节录、图注与考释分列。<br>${button('all','全部条目与检索　↗')}</div></div>`,button('prev',gi?'←　上一部':'←　史料目录')+`<span>${pad(gi+1)}　/　07</span>`+button('next',gi===6?'目录　→':'下一部　→'))
+}
+function detail(n){
+ const r=row(n);if(!r)return home()
+ gi=G.findIndex(g=>g[3].includes(n));id=n;all=false
+ const [title,sub,lead,ns]=G[gi]
+ const note=esc(r.note).replace(/S(\d{2})/g,(_,k)=>button('r'+Number(k),'S'+k+' ↗','qcross'))
+ const source=r.url.startsWith('https://kns.')?'原刊索引':'查阅出处'
+ show(`<div><div class="qtag">${title}　／　${r.id}</div><h2 class="qlead">${esc(r.title)}</h2>${button('zoom',image(r),'qimage')}<div class="qcap qsmall"><span>${esc(r.caption)}</span>${button('zoom','放大图版　＋')}</div></div><div><div class="qtag">${esc(r.quote_type)}</div><div class="qtext">${esc(r.quote)}</div><div class="qtag">考释</div><p class="qp">${note}</p><div class="qref"><p>${esc(r.source_title)}</p><div class="qsmall">${esc(r.author)}　·　${esc(r.year)}<br>${esc(r.publication)}<br>${esc(r.locator)}</div><div class="qend">${button('g'+gi,title+'目录')}${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${source} ↗</a>`:''}</div></div></div>`,button('back',origin?'←　检索结果':'←　'+title)+`<span>${pad(ns.indexOf(n)+1)} / ${pad(ns.length)}</span>`+button('next',ns[ns.length-1]===n?'本部首则　→':'下一则　→'))
+}
+function zoom(open){
+ if(open){lastFocus=document.activeElement;z.insertAdjacentHTML('beforeend',image(row(id)));z.hidden=false;z.scrollTop=0;z.scrollLeft=0;z.querySelector('button').focus({preventScroll:true})}
+ else if(!z.hidden){z.hidden=true;z.querySelector('img')?.remove();if(d.open)lastFocus?.focus({preventScroll:true})}
+}
+function go(k){
+ if(!z.hidden){zoom(false);return}
+ if(k==='zoom')return zoom(true)
+ if(k==='home')return home()
+ if(k==='all')return search()
+ if(k==='close')return d.close()
+ if(k==='back')return id?(origin?search():group(gi)):gi>=0||all?home():d.close()
+ if(/^g\d+$/.test(k))return group(+k.slice(1))
+ if(/^r\d+$/.test(k))return detail(+k.slice(1))
+ if(!['next','prev'].includes(k)||all)return
+ const step=k==='next'?1:-1
+ if(id){const ns=G[gi][3];return detail(ns[(ns.indexOf(id)+step+ns.length)%ns.length])}
+ const i=gi+step;return i<0||i>=G.length?home():group(i)
+}
+d.addEventListener('click',e=>{e.stopPropagation();const el=e.target.closest('[data-q]');if(el)go(el.dataset.q);else if(!z.hidden)zoom(false)})
+d.addEventListener('cancel',e=>{e.preventDefault();go('back')})
+d.addEventListener('keydown',e=>{
+ e.stopPropagation()
+ if(!z.hidden&&e.key==='Tab'){e.preventDefault();z.querySelector('button').focus()}
+ if(e.target.tagName==='INPUT'||!z.hidden)return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(e.key==='ArrowLeft'?'prev':'next')}
+})
+d.addEventListener('close',()=>{zoom(false);m.replaceChildren();b.replaceChildren()})
+window.sourceHeading=key=>rows.find(r=>r.id===key)?.title||key
+window.showLibrary=function(key){
+ if(!player.paused)player.pause()
+ zoom(false)
+ if(!d.open)d.showModal()
+ q('[data-pdf]').href=window.fileURL('assets/陵园史料图录.pdf')
+ origin=false
+ if(typeof key==='string'&&/^S\d{2}$/.test(key))detail(+key.slice(1));else home()
+}
+})()
+</script></body></html>
