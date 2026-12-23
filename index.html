@@ -359,7 +359,7 @@ function read(s){
 const ext=(t,u)=>u?'<a rel="noopener noreferrer" target="_blank" href="'+asText(u)+'">'+asText(t)+'</a>':asText(t)
 const listRefs=a=>a.map(k=>{let [t,kind,loc,u]=ref[k];return '<li>'+ext(t,u)+'<small>'+asText(kind)+'　·　'+asText(loc)+'</small></li>'}).join('')
 const books='<button data-act="catalog">文献与图版 <b>↗</b></button><button data-act="credits">影像来源 <b>↗</b></button>'
-function intro(){read('<span class="gold mini">关于本展</span><h2>骊山之北</h2><p>从封土顶端的草木，到檐下的云纹瓦当，再到封土下的墓室尺度，七组图景从不同距离观察秦始皇陵陵园。</p><h3>如何阅读</h3><p>每章的“考古与复原”说明遗迹、文献和推测之间的距离。影片以公元前 210 年为回溯节点，各处建筑的共存年代仍待考。封土下的主墓室只展示物探估计尺度。</p><h3>山水与画意</h3><p>袁耀的《骊山避暑图》屏绘于清代，题材关乎唐代华清宫。后世绘画可以启发取景，但画中宫苑不能作为秦代建筑的依据。</p><ul>'+listRefs(['S','D1'])+'</ul><h3>作者与机构</h3><p class="small">徐跃家　严鑫　陈未　祝磊<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p>'+books)}
+function intro(){read('<span class="gold mini">关于本展</span><h2>骊山之北</h2><p>从封土顶端的草木，到檐下的云纹瓦当，再到封土下的墓室尺度，七组图景从不同距离观察秦始皇陵陵园。</p><h3>如何阅读</h3><p>每章的“考古与复原”说明遗迹、文献和推测之间的距离。影片以公元前 210 年为回溯节点，各处建筑的共存年代仍待考。封土下的主墓室只展示物探估计尺度。</p><h3>山水与画意</h3><p>袁耀的《骊山避暑图》屏绘于清代，题材关乎唐代华清宫。后世绘画可以启发取景，但画中宫苑不能作为秦代建筑的依据。</p><ul>'+listRefs(['S','D1'])+'</ul><h3>作者与机构</h3><p class="small">徐跃家　祝磊　严鑫　陈未<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p>'+books)}
 function photoCredit(k){
  if(k==='present')return '<p class="small">'+ext('The burial pyramid','https://www.flickr.com/photos/30557460@N05/48043207492/')+' · Scott Edmunds，2019 年 5 月 2 日，'+ext('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')+'，裁切。</p>'
  if(!pics[k])return ''
@@ -396,7 +396,7 @@ function notes(){
 }
 function catalog(){window.showLibrary()}
 function credits(){
- read('<span class="gold mini">影像与素材</span><h2>光影的出处</h2><h3>临潼实景</h3><p>'+ext('The burial pyramid','https://www.flickr.com/photos/30557460@N05/48043207492/')+'</p><p class="small">Scott Edmunds · 2019 年 5 月 2 日 · '+ext('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')+' · 裁切与调色。影片开头及封土图景的当代照片。</p><h3>陵园场景</h3><p class="small">陵园建筑与山水依考古记录和文献推想。古鱼池岸线、水位及植物分布尚未确定。</p><h3>材质与地形</h3><p class="small">地形参考公开高程数据，材质和部分植被取自 CC0 资源。网页三维展示使用 '+ext('Three.js',window.fileURL('图景/Three-LICENSE.txt'))+'。</p><hr><h3>作者与机构</h3><p class="small">徐跃家　严鑫　陈未　祝磊<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p><button data-act="catalog">文献与图版 <b>↗</b></button>')
+ read('<span class="gold mini">影像与素材</span><h2>光影的出处</h2><h3>临潼实景</h3><p>'+ext('The burial pyramid','https://www.flickr.com/photos/30557460@N05/48043207492/')+'</p><p class="small">Scott Edmunds · 2019 年 5 月 2 日 · '+ext('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')+' · 裁切与调色。影片开头及封土图景的当代照片。</p><h3>陵园场景</h3><p class="small">陵园建筑与山水依考古记录和文献推想。古鱼池岸线、水位及植物分布尚未确定。</p><h3>材质与地形</h3><p class="small">地形参考公开高程数据，材质和部分植被取自 CC0 资源。网页三维展示使用 '+ext('Three.js',window.fileURL('图景/Three-LICENSE.txt'))+'。</p><hr><h3>作者与机构</h3><p class="small">徐跃家　祝磊　严鑫　陈未<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p><button data-act="catalog">文献与图版 <b>↗</b></button>')
 }
 
 article.onclick=e=>{const target=e.target.closest('[data-evidence]');if(target)return window.showLibrary(target.dataset.evidence);let a=e.target.closest('[data-act]');if(a)({catalog,intro,credits,cross,watchFromHere})[a.dataset.act]()}
@@ -666,7 +666,7 @@ function show(content,foot){
  m.innerHTML='<div class="qw">'+content+'</div>';b.innerHTML=foot
  m.scrollTop=0;m.focus({preventScroll:true})
 }
-function credits(){return '<div class="qby"><div><b>作者</b><span>徐跃家　严鑫　陈未　祝磊</span></div><div><b>机构</b><span>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）</span></div></div>'}
+function credits(){return '<div class="qby"><div><b>作者</b><span>徐跃家　祝磊　严鑫　陈未</span></div><div><b>机构</b><span>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）</span></div></div>'}
 function home(){
  gi=-1;id=0;all=false;origin=false;term=''
  show(`<div><div class="qtag">秦始皇陵　／　史料库</div><h2>文献与图版</h2><p class="qp">从骊山北麓到封土之下，循七个主题，读古籍、发掘简报与物探记录。</p><div class="qnote">${button('all','全部条目与检索　↗')}</div></div><div class="qbook">${G.map(([title,sub,_,ns],i)=>button('g'+i,`<span class="qnum">${pad(i+1)}</span><strong>${title}</strong><span class="qsmall">${ns.length} 则</span><i>↗</i>`,'qline')).join('')}${credits()}</div>`,button('close','←　返回陵园')+'<span>七部　·　35 则</span>'+button('g0','开卷　→'))
