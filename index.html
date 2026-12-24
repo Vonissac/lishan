@@ -1,8 +1,10 @@
 <!doctype html><html lang="zh-Hans"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#181a16">
 <title>骊山 · 秦始皇陵</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 40 44%22%3E%3Cpath fill=%22none%22 stroke=%22%23eacb93%22 d=%22M2 38V7l18-5 18 5v31l-18 5z%22/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="图景/wide-s.webp" fetchpriority="high" media="(max-width:650px)">
-<link rel="preload" as="image" href="图景/wide.webp" fetchpriority="high" media="(min-width:651px)">
+<link rel="preload" as="image" href="图景/wide-s.webp" fetchpriority="high" media="(min-width:651px) and (max-width:1350px)">
+<link rel="preload" as="image" href="图景/wide.webp" fetchpriority="high" media="(min-width:1351px)">
 <style>
 :root{--silk:#fbf5e9;--brass:#eacb93;--rule:#eee4c442;--back:#151712;--g:clamp(26px,5.1vw,108px);--serif:"Songti SC",STSong,"Noto Serif CJK SC","Source Han Serif SC","SimSun",serif;--sans:"PingFang SC","Microsoft YaHei",sans-serif;color:var(--silk);font:14px var(--sans);background:var(--back);color-scheme:dark}
 *{box-sizing:border-box}
@@ -324,7 +326,7 @@ main{bottom:var(--dock)}#story{touch-action:pan-y}
 <symbol id="notes" viewBox="0 0 24 24"><path d="M2.5 4.5Q7 3 12 6q5-3 9.5-1.5v15Q17 18 12 21q-5-3-9.5-1.5ZM12 6v15"/></symbol>
 </defs></svg>
 <header><button class="brand" id="home" aria-label="秦始皇陵首页">
-<svg class="mark" viewBox="0 0 40 44" aria-hidden="true"><path d="M2 38.5V7l18-5 18 5v31.5Zm4-4L16 21h8l10 13.5M2 28l10-12h16l10 12M2 19l8-8h20l8 8M12 34.5l6-9h4l6 9M20v5"/></svg>
+<svg class="mark" viewBox="0 0 40 44" aria-hidden="true"><path d="M2 38.5V7l18-5 18 5v31.5Zm4-4L16 21h8l10 13.5M2 28l10-12h16l10 12M2 19l8-8h20l8 8M12 34.5l6-9h4l6 9M20 34.5v5"/></svg>
 <span><b>秦始皇陵</b><span class="en">Mausoleum of Qin</span></span></button>
 <button id="shareSite" type="button" aria-label="分享展览链接">分享 ↗</button><nav aria-label="主导航"><button id="scenes"><svg class="navicon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3z M3 15l5-5 5 5 3-3 5 5 M15 8h1"/></svg>图景</button><button id="model"><svg class="navicon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 2 7v10l10 5 10-5V7L12 2z M2 7l10 5 10-5 M12 12v10"/></svg>三维陵园</button><button id="library"><svg class="navicon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4q5-1 10 2 5-3 10-2v15q-5-1-10 2-5-3-10-2z M12 6v15"/></svg>史料</button><button class="play" id="film"><svg class="navicon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4z M10 8l6 4-6 4z"/></svg><svg viewBox="0 0 24 24"><path d="M6 4v16l13-8Z"/></svg>影片</button></nav></header>
 <main>
@@ -482,7 +484,7 @@ function read(s){
 const ext=(t,u)=>u?'<a rel="noopener noreferrer" target="_blank" href="'+asText(u)+'">'+asText(t)+'</a>':asText(t)
 const listRefs=a=>a.map(k=>{let [t,kind,loc,u]=ref[k];return '<li>'+ext(t,u)+'<small>'+asText(kind)+'　·　'+asText(loc)+'</small></li>'}).join('')
 const books='<button data-evidence="modern">研究书目 · 139 种 <b>↗</b></button><button data-act="catalog">文献与图版 <b>↗</b></button><button data-act="credits">影像来源 <b>↗</b></button>'
-function intro(){read('<span class="gold mini">关于本展</span><h2>骊山之北</h2><p>从封土顶端的草木，到檐下的云纹瓦当，再到封土下的墓室尺度，七组图景从不同距离观察秦始皇陵陵园。</p><h3>如何阅读</h3><p>每章的“考古与复原”说明遗迹、文献和推测之间的距离。影片以公元前 210 年为回溯节点，各处建筑的共存年代仍待考。封土下的主墓室只展示物探估计尺度。</p><h3>山水与画意</h3><p>袁耀的《骊山避暑图》屏绘于清代，题材关乎唐代华清宫。后世绘画可以启发取景，但画中宫苑不能作为秦代建筑的依据。</p><ul>'+listRefs(['S','D1'])+'</ul><h3>作者与机构</h3><p class="small">徐跃家<br>祝磊<br>严鑫<br>陈未<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p>'+books)}
+function intro(){read('<span class="gold mini">关于本展</span><h2>骊山之北</h2><p>从封土顶端的草木，到檐下的云纹瓦当，再到封土下的墓室尺度，七组图景从不同距离观察秦始皇陵陵园。</p><h3>如何阅读</h3><p>每章的“考古与复原”说明遗迹、文献和推测之间的距离。影片以公元前 210 年为回溯节点，各处建筑的共存年代仍待考。封土下的主墓室只展示物探估计尺度。</p><h3>山水与画意</h3><p>袁耀的《骊山避暑图》屏绘于清代，题材关乎唐代华清宫。后世绘画可以启发取景，但画中宫苑不能作为秦代建筑的依据。</p><ul>'+listRefs(['S','D1'])+'</ul><h3>作者与机构</h3><p class="small">徐跃家<br>祝磊<br>严鑫<br>陈未<br>北京建筑大学<br>智能设计与虚拟建造北京市重点实验室<br>文化遗产保护产学研合作基地（北京建筑大学 - 秦始皇陵博物馆共建）<br><a href="'+window.fileURL('assets/骊山之北_秦始皇陵研究.pdf')+'" target="_blank" rel="noopener">打开秦始皇陵研究 PDF　↗</a><br><a href="'+window.fileURL('assets/陵园史料图录.pdf')+'" target="_blank" rel="noopener">打开考据图录 PDF　↗</a></p>'+books)}
 function photoCredit(k){
  if(k==='present')return '<p class="small">'+ext('The burial pyramid','https://www.flickr.com/photos/30557460@N05/48043207492/')+' · Scott Edmunds，2019 年 5 月 2 日，'+ext('CC BY 2.0','https://creativecommons.org/licenses/by/2.0/')+'，裁切。</p>'
  if(!pics[k])return ''
@@ -826,11 +828,11 @@ let rv='',historyStack=[],termR='',restore=0
 function modern(i=-1){
  rv=i<0?'modern':'set'+i;gi=-1;id=0;all=false;origin=false
  const books=inTopic(i),h=i<0
- const lead=h?'图录第 42 至 64 页所收 139 种研究书目，分列九类。按原文转录、转引书目和 DOI 题录标明查阅范围。':lenses[i]
+ const lead=h?'图录第 42 至 64 页所收 139 种研究书目，分列十类。按原文转录、转引书目和 DOI 题录标明查阅范围。':lenses[i]
  const r=h?null:row(sid(tags[i]))
- const left='<div><div class="qtag">研究书目　／　'+(h?'九部':pad(i+1))+'</div><h2>'+(h?'考古与研究':topics[i])+'</h2><p class="qp">'+lead+'</p>'+(h?'<div class="qnote qsmall">35 种原文转录　·　60 种转引书目　·　44 种DOI 题录<br>比较资料仅供参照。仅有题录或转引的条目未据原刊全文核对。</div>':'<div class="rx">'+button('r'+sid(r.id),image(r)+'<small>'+r.id+'　'+r.title+' ↗</small>')+'</div>')+'<div class="qnote">'+button('all','检索史料与研究书目　↗')+'</div></div>'
+ const left='<div><div class="qtag">研究书目　／　'+(h?'十类':pad(i+1))+'</div><h2>'+(h?'考古与研究':topics[i])+'</h2><p class="qp">'+lead+'</p>'+(h?'<div class="qnote qsmall">35 种原文转录　·　60 种转引书目　·　44 种DOI 题录<br>比较资料仅供参照。仅有题录或转引的条目未据原刊全文核对。</div>':'<div class="rx">'+button('r'+sid(r.id),image(r)+'<small>'+r.id+'　'+r.title+' ↗</small>')+'</div>')+'<div class="qnote">'+button('all','检索史料与研究书目　↗')+'</div></div>'
  const list=h?topics.map((t,j)=>button('set'+j,'<span class="qnum">'+pad(j+1)+'</span><strong>'+t+'</strong><span class="qsmall">'+inTopic(j).length+' 种</span><i>↗</i>','qline')).join(''):'<div class="qtag">本部书目　／　'+books.length+' 种</div>'+books.map(rline).join('')
- show(left+'<div class="'+(h?'qbook':'')+'">'+list+'</div>',button(h?'home':'modern',h?'←　史料目录':'←　研究书目')+'<span>'+(h?'R01 – R139':pad(i+1)+' / 09')+'</span>'+button(i===topics.length-1?'modern':'set'+(i+1),h?'开卷　→':i===topics.length-1?'总目　→':'下一部　→'))
+ show(left+'<div class="'+(h?'qbook':'')+'">'+list+'</div>',button(h?'home':'modern',h?'←　史料目录':'←　研究书目')+'<span>'+(h?'R01 – R139':pad(i+1)+' / 10')+'</span>'+button(i===topics.length-1?'modern':'set'+(i+1),h?'开卷　→':i===topics.length-1?'总目　→':'下一类　→'))
 }
 function book(n){
  const r=studies[n-1];if(!r)return modern()
